@@ -684,6 +684,7 @@
 
 [tools]
 "https://github.com/DavidBaddeley/connectiq-tester" = { description = "Fork of `connectiq-tester` with screenshot support"}
+"https://github.com/SilenceLeo/snowb-bmf" = {}
 "https://github.com/blackdogit/connectiq-monkeyc" = {}
 "https://github.com/blackshadev/garmin-connectiq-release-action" = {}
 "https://github.com/bombsimon/garmin-monkeyc.nvim" = {}
@@ -700,6 +701,7 @@
 "https://github.com/dtretyakov/idea-monkeyc" = {}
 "https://github.com/flocsy/GarminSportsDev" = {}
 "https://github.com/flocsy/garmin-dev-tools" = {}
+"https://github.com/fzipp/bmfont" = {}
 "https://github.com/gcaufield/MonkeyContainer" = {}
 "https://github.com/gcaufield/MonkeyInject" = {}
 "https://github.com/gcaufield/MonkeyPack" = {}
@@ -716,7 +718,9 @@
 "https://github.com/pcolby/connectiq-sdk-manager" = {}
 "https://github.com/pzl/ciqdb" = {}
 "https://github.com/semolina-solutions/rules_ciq" = {}
+"https://github.com/soimy/msdf-bmfont-xml" = {}
 "https://github.com/sunpazed/garmin-tilemapper" = {}
+"https://github.com/vladimirgamalyan/fontbm" = {}
 "https://github.com/voltangle/kumitateru" = {}
 "https://jiake.app" = { name = "JiaKe.app Garmin Mockup", description = "Garmin watch screenshot mockups generator" }
 "https://marketplace.visualstudio.com/items?itemName=garmin.monkey-c" = { name = "VS Code Monkey C", description = "Official VS Code extension for Monkey C"}
@@ -734,6 +738,7 @@
 "https://github.com/YAWNICK/MonkeyAOC" = { description = "[Advent of Code](https://adventofcode.com) in Monkey C" }
 "https://github.com/ZachXu/NextMatchReminder" = {}
 "https://github.com/acrossthekyle/garmin" = { description = "Collection of projects created over the years for Garmin watches." }
+"https://github.com/blotspot/garmin-device-specs" = {}
 "https://github.com/creacominc/connectiq-PowerFieldTests" = {}
 "https://github.com/cyberang3l/garmin-monkey-c-neovim-language-server" = {}
 "https://github.com/douglasr/connectiq-samples" = {}
