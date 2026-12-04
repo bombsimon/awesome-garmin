@@ -40,7 +40,7 @@
 "https://github.com/Laverlin/Yet-Another-WatchFace" = {}
 "https://github.com/MrJacquers/GarminBlendWatchFace" = {}
 "https://github.com/NickSteen/BYOD-Watchface" = {}
-"https://github.com/Norulab/phosphore-connect-iq" = { name = "Phosphore", description = "Monkey C watch face for Venu X1 and Venu 4 (45 mm) with a minute-driven Lissajous curve and a seven-segment clock" }
+"https://github.com/Norulab/phosphore-connect-iq" = {}
 "https://github.com/OliverHannover/Aviatorlike" = {}
 "https://github.com/OliverHannover/Aviatorlike_1Hz" = {}
 "https://github.com/OliverHannover/Formula_1" = {}
