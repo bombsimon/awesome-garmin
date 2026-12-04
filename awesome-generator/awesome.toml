@@ -224,6 +224,7 @@
 "https://gitlab.com/knusprjg/plotty-mcclockface" = {}
 "https://gitlab.com/nz_brian/garmin.watch.analogplus" = {}
 "https://gitlab.com/ravenfeld/Connect-IQ-WatchFace" = {}
+"https://norulab.com/garmin-watch-faces/phosphore/" = { name = "Phosphore", description = "Free watch face for Venu X1 and Venu 4 (45 mm) with a minute-driven Lissajous curve and a seven-segment clock" }
 
 [data_fields]
 "https://github.com/ActiveLook/Garmin-Datafield-sample-code" = {}
