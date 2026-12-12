@@ -554,6 +554,7 @@
 "https://github.com/gatkin/commute-tracker" = {}
 "https://github.com/georgefang13/STRIDE_CIQ_CustomBleProfile" = { description = "Connect FR265 to your STRIDE hardware" }
 "https://github.com/gergo225/StepGetterWatch" = {}
+"https://github.com/grzegorz-krzyzak/garmin-wristtalk" = {}
 "https://github.com/hansiglaser/ConnectIQ" = {}
 "https://github.com/harknus/ManualHR" = {}
 "https://github.com/house-of-abbey/GarminHomeAssistant" = {}
