@@ -648,6 +648,7 @@
 "https://gitlab.com/ravenfeld/Connect-IQ-App-ChronoGym" = { name = "Chrono Gym", description = "Set count and rest timer" }
 "https://gitlab.com/ravenfeld/Connect-IQ-App-Compass" = { name = "Compass App", description = "Compass" }
 "https://gitlab.com/ravenfeld/Connect-IQ-App-Timer" = { name = "Timer", description = "Add several timer already registered" }
+"https://wristtale.com/en/garmin-txt-reader" = { name = "WristTale", description = "Offline e-book and TXT reader for Garmin watches and Edge bike computers" }
 
 [audio_content_providers]
 "https://github.com/memen45/SubMusic" = {}
