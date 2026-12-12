@@ -554,7 +554,7 @@
 "https://github.com/gatkin/commute-tracker" = {}
 "https://github.com/georgefang13/STRIDE_CIQ_CustomBleProfile" = { description = "Connect FR265 to your STRIDE hardware" }
 "https://github.com/gergo225/StepGetterWatch" = {}
-"https://github.com/grzegorz-krzyzak/garmin-wristtalk" = { name = "WristTalk", description = "Voice assistant for Home Assistant on your Garmin watch - [Connect IQ store](https://apps.garmin.com/apps/515ad521-de52-4de0-b7f5-00ec036d4914), [Home Assistant integration](https://github.com/grzegorz-krzyzak/ha-wristtalk)" }
+"https://github.com/grzegorz-krzyzak/garmin-wristtalk" = {}
 "https://github.com/hansiglaser/ConnectIQ" = {}
 "https://github.com/harknus/ManualHR" = {}
 "https://github.com/house-of-abbey/GarminHomeAssistant" = {}
