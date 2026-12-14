@@ -792,6 +792,7 @@
 "https://github.com/muktihari/rustyfit" = {}
 "https://github.com/nicohlr/garmin-fetch" = {}
 "https://github.com/nrvim/garmin-givemydata" = {}
+"https://github.com/openathleteorg/openathlete" = { description = "Self-hostable training platform for athletes and coaches: imports Garmin activities and sends planned structured workouts to Garmin watches" }
 "https://github.com/openivity/openivity.github.io" = {}
 "https://github.com/petergardfjall/garminexport" = {}
 "https://github.com/stadelmanma/fitparse-rs" = {}
