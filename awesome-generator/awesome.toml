@@ -685,6 +685,8 @@
 "https://github.com/starryalley/Unquestionify-android" = {}
 "https://github.com/urbandroid-team/Sleep-as-Android-Garmin-Addon" = {}
 
+"https://gymfuse.app" = { name = "Gymfuse", description = "Desktop app (macOS + Windows) that syncs Bluetooth FTMS gym equipment (treadmills, bikes, rowers) to Garmin Connect, Strava, and Zwift." }
+
 [tools]
 "https://github.com/DavidBaddeley/connectiq-tester" = { description = "Fork of `connectiq-tester` with screenshot support"}
 "https://github.com/SilenceLeo/snowb-bmf" = {}
