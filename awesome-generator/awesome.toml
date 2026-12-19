@@ -725,14 +725,14 @@
 "https://github.com/sunpazed/garmin-tilemapper" = {}
 "https://github.com/vladimirgamalyan/fontbm" = {}
 "https://github.com/voltangle/kumitateru" = {}
-"https://jiake.app" = { name = "JiaKe.app Garmin Mockup", description = "Garmin watch screenshot mockups generator" }
-"https://marketplace.visualstudio.com/items?itemName=garmin.monkey-c" = { name = "VS Code Monkey C", description = "Official VS Code extension for Monkey C"}
+"https://jiake.app" = { name = "JiaKe.app Garmin Mockup", description = "Garmin watch screenshot mockups generator", closed_source = true }
+"https://marketplace.visualstudio.com/items?itemName=garmin.monkey-c" = { name = "VS Code Monkey C", description = "Official VS Code extension for Monkey C", closed_source = true }
 "https://www.angelcode.com/products/bmfont" = { name = "Bitmap Font Generator", description = "Generate bitmap fonts from TrueType fonts" }
 
 [miscellaneous]
 "https://developer.garmin.com/connect-iq/overview" = { name = "Official Garmin developer site", description = "Information about Garmin development and the Monkey C language" }
 "https://forums.garmin.com/developer/connect-iq" = { name = "Connect IQ developer forum", description = "Forum to talk anything Connect IQ related" }
-"https://garmin.watchfacebuilder.com" = { name = "Watch Face Builder", description = "Build (or download) watch faces in the browser" }
+"https://garmin.watchfacebuilder.com" = { name = "Watch Face Builder", description = "Build (or download) watch faces in the browser", closed_source = true }
 "https://github.com/AndrewKhassapov/connect-iq" = {}
 "https://github.com/Artaud/CIQ-Comm-failure-sample" = {}
 "https://github.com/Likenttt/garmin-games" = {}

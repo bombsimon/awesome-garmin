@@ -126,8 +126,8 @@ impl std::fmt::Display for ResourceType {
 }
 
 /// The TomlFileItem represents a single row in the TOML file that is used to define resources.
-/// Currently it only contains support for a custom name and a description. This is mostly useful
-/// if the resource is not a GitHub or GitLab repository.
+/// Currently it only contains support for a custom name, a description and if the resource is closed
+/// source. This is mostly useful if the resource is not a GitHub or GitLab repository.
 #[serde_as]
 #[derive(Debug, Serialize, Deserialize)]
 struct TomlFileItem {
@@ -137,6 +137,8 @@ struct TomlFileItem {
     #[serde_as(as = "NoneAsEmptyString")]
     #[serde(default)]
     description: Option<String>,
+    #[serde(default)]
+    closed_source: bool,
 }
 
 /// The TOML file holds all resources that should be generated in the final README.
@@ -165,6 +167,8 @@ struct GarminResource {
     #[serde(with = "ymd_date")]
     last_updated: Option<chrono::DateTime<chrono::Utc>>,
     is_archived: bool,
+    #[serde(default)]
+    is_closed_source: bool,
     star_count: Option<u32>,
 }
 
@@ -392,7 +396,13 @@ fn resources_to_str(resources: &serde_json::Value, show_description: bool) -> St
                 let last_updated = resource.get("last_updated").and_then(|l| l.as_str());
                 let is_archived = resource.get("is_archived").and_then(|a| a.as_bool());
 
-                output.push_str(&format!("| [{name}]({url}) "));
+                let is_closed_source = resource
+                    .get("is_closed_source")
+                    .and_then(|c| c.as_bool())
+                    .unwrap_or_default();
+                let closed_source_marker = if is_closed_source { "&nbsp;🔒" } else { "" };
+
+                output.push_str(&format!("| [{name}]({url}){closed_source_marker} "));
 
                 if show_description {
                     if let Some(description) = description {
@@ -528,6 +538,7 @@ async fn update_resource(
                 url: resource_url,
                 last_updated: None,
                 is_archived: false,
+                is_closed_source: resource.closed_source,
                 star_count: None,
             }),
             true,
@@ -602,6 +613,7 @@ async fn update_github_resource(
         url: resource_url.to_string(),
         last_updated: result.pushed_at,
         is_archived: result.archived.unwrap_or_default(),
+        is_closed_source: resource.closed_source,
         star_count: result.stargazers_count,
     };
 
@@ -645,6 +657,7 @@ async fn update_gitlab_resource(
         url: resource_url.to_string(),
         last_updated: Some(result.last_activity_at),
         is_archived: result.archived,
+        is_closed_source: resource.closed_source,
         star_count: Some(result.star_count),
     };
 
@@ -821,6 +834,7 @@ mod test {
                 description: None,
                 url: "#".to_string(),
                 is_archived: false,
+                is_closed_source: false,
                 star_count: None,
             },
             GarminResource {
@@ -829,6 +843,7 @@ mod test {
                 description: None,
                 url: "#".to_string(),
                 is_archived: false,
+                is_closed_source: false,
                 star_count: None,
             },
             GarminResource {
@@ -837,6 +852,7 @@ mod test {
                 description: None,
                 url: "#".to_string(),
                 is_archived: false,
+                is_closed_source: false,
                 star_count: None,
             },
         ];
@@ -863,6 +879,7 @@ mod test {
                     TomlFileItem {
                         name: None,
                         description: None,
+                        closed_source: false,
                     },
                 )
             })
@@ -911,11 +928,39 @@ mod test {
         assert!(super::sample_resources(resources, 0).is_empty());
     }
 
+    #[test]
+    fn closed_source_is_parsed_from_toml() {
+        let resources: std::collections::HashMap<String, TomlFileItem> = toml::from_str(
+            r#"
+            "https://example.com/closed" = { name = "Closed", closed_source = true }
+            "https://example.com/open" = { name = "Open" }
+            "#,
+        )
+        .unwrap();
+
+        assert!(resources["https://example.com/closed"].closed_source);
+        assert!(!resources["https://example.com/open"].closed_source);
+    }
+
+    #[test]
+    fn only_closed_source_resources_are_marked() {
+        let resources = serde_json::json!([
+            { "name": "Closed", "url": "https://example.com/closed", "is_closed_source": true },
+            { "name": "Open", "url": "https://example.com/open", "is_closed_source": false },
+        ]);
+
+        let output = super::resources_to_str(&resources, true);
+
+        assert!(output.contains("[Closed](https://example.com/closed)&nbsp;🔒 |"));
+        assert!(output.contains("[Open](https://example.com/open) |"));
+    }
+
     #[tokio::test]
     async fn test_github() {
         let empy_toml = TomlFileItem {
             name: None,
             description: None,
+            closed_source: false,
         };
         let octocrab = Arc::new(super::github_client().unwrap());
 
@@ -940,6 +985,7 @@ mod test {
         let empy_toml = TomlFileItem {
             name: None,
             description: None,
+            closed_source: false,
         };
         let glab = Arc::new(super::gitlab_client().await.unwrap());
 

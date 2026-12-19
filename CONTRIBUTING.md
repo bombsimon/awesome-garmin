@@ -46,6 +46,12 @@ Closed source resources can be added to `tools`, `miscellaneous` and
 - Are free, or have a free tier that's useful on its own.
 - Are added by someone who discloses if they're affiliated with it.
 
+Set `closed_source = true` on these so they're marked with 🔒 in the README.
+
+```toml
+"https://example.com" = { name = "Example", description = "What it does", closed_source = true }
+```
+
 If the source is available, always link to the repository and not the website.
 
 ## Adding a resource
