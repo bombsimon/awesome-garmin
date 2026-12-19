@@ -269,6 +269,7 @@
 "https://github.com/flocsy/FitFieldWasterDF" = {}
 "https://github.com/flowstatedev/ciq-runpower" = {}
 "https://github.com/gcormier9/GRun" = {}
+"https://github.com/google/open-location-code" = {}
 "https://github.com/grafstrom/ORun" = {}
 "https://github.com/guibber/4caster" = {}
 "https://github.com/holubp/Connect-IQ-lap-max-speed" = {}
@@ -448,6 +449,7 @@
 "https://github.com/srwalter/garmin-tesla" = {}
 "https://github.com/starryalley/Unquestionify" = {}
 "https://github.com/starryalley/garmin-birds-around" = {}
+"https://github.com/sunpazed/garmin-ciqsummit17" = { description = "A basic widget that displays tweets from #ciqsummit17" }
 "https://github.com/tanstaaflFH/BabyLog-Feed-ConnectIQ" = {}
 "https://github.com/tanstaaflFH/BabyLog-Sleep-ConnectIQ" = {}
 "https://github.com/tanvir-dhanjal/Garmin-NBA-Widget" = {}
@@ -662,11 +664,15 @@
 "https://github.com/douglasr/ciqtools-graphing" = { description = "A clone of the graphing functionality present within Garmin devices natively" }
 "https://github.com/douglasr/ciqtools-number-picker" = { description = "Number picker barrel" }
 "https://github.com/douglasr/msgpack-monkeyc" = {}
+"https://github.com/gcaufield/MonkeyInject" = {}
+"https://github.com/gcaufield/MonkeyTest" = {}
 "https://github.com/hurenkam/WidgetBarrel" = {}
 "https://github.com/mannyray/ANTPlusHeartStrap" = { description = "Code for connecting your ANT+ heart strap to your garmin watch" }
 "https://github.com/mannyray/GarminBytePacking" = { description = "Garmin library that adds functions for manipulating ByteArrays, Floats, Doubles and Longs" }
 "https://github.com/mikkosh/AntAssetTracker" = {}
+"https://github.com/tinymetrix/client" = { name = "Tinymetrix", description = "Platform to keep tracked analytics on garmin apps (installs, uninstall, engagement, etc)" }
 "https://github.com/vtrifonov-esfiddle/ConnectIqDataPickers" = {}
+"https://github.com/wkusnierczyk/garmin-monkey-utils" = {}
 "https://gitlab.com/waterkip/opn-monkeyc" = {}
 
 [companion_apps]
@@ -686,6 +692,7 @@
 "https://github.com/urbandroid-team/Sleep-as-Android-Garmin-Addon" = {}
 
 [tools]
+"https://garmin.watchfacebuilder.com" = { name = "Watch Face Builder", description = "Build (or download) watch faces in the browser", closed_source = true }
 "https://github.com/DavidBaddeley/connectiq-tester" = { description = "Fork of `connectiq-tester` with screenshot support"}
 "https://github.com/SilenceLeo/snowb-bmf" = {}
 "https://github.com/blackdogit/connectiq-monkeyc" = {}
@@ -700,18 +707,19 @@
 "https://github.com/cyberang3l/GarminMonkeyCBoilerPlate" = {}
 "https://github.com/cyberang3l/GarminSettingsFileParser" = {}
 "https://github.com/cyberang3l/garmin-linux-development-environment" = {}
+"https://github.com/cyberang3l/garmin-monkey-c-neovim-language-server" = {}
 "https://github.com/cyberang3l/vim-monkey-c" = {}
 "https://github.com/dtretyakov/idea-monkeyc" = {}
 "https://github.com/flocsy/GarminSportsDev" = {}
+"https://github.com/flocsy/VibraTest" = {}
 "https://github.com/flocsy/garmin-dev-tools" = {}
 "https://github.com/fzipp/bmfont" = {}
 "https://github.com/gcaufield/MonkeyContainer" = {}
-"https://github.com/gcaufield/MonkeyInject" = {}
 "https://github.com/gcaufield/MonkeyPack" = {}
-"https://github.com/gcaufield/MonkeyTest" = {}
 "https://github.com/himanushi/dithering-converter" = {}
 "https://github.com/idoo/connect-iq-mcp" = {}
 "https://github.com/kalemena/docker-connectiq" = {}
+"https://github.com/klimeryk/vim-monkey-c" = {}
 "https://github.com/maca88/directive-preprocessor" = {}
 "https://github.com/markw65/monkeyc-optimizer" = {}
 "https://github.com/markw65/prettier-extension-monkeyc" = {}
@@ -725,6 +733,7 @@
 "https://github.com/sunpazed/garmin-tilemapper" = {}
 "https://github.com/vladimirgamalyan/fontbm" = {}
 "https://github.com/voltangle/kumitateru" = {}
+"https://github.com/waterkip/connectiq-sdk-docker" = {}
 "https://jiake.app" = { name = "JiaKe.app Garmin Mockup", description = "Garmin watch screenshot mockups generator", closed_source = true }
 "https://marketplace.visualstudio.com/items?itemName=garmin.monkey-c" = { name = "VS Code Monkey C", description = "Official VS Code extension for Monkey C", closed_source = true }
 "https://www.angelcode.com/products/bmfont" = { name = "Bitmap Font Generator", description = "Generate bitmap fonts from TrueType fonts" }
@@ -732,7 +741,6 @@
 [miscellaneous]
 "https://developer.garmin.com/connect-iq/overview" = { name = "Official Garmin developer site", description = "Information about Garmin development and the Monkey C language" }
 "https://forums.garmin.com/developer/connect-iq" = { name = "Connect IQ developer forum", description = "Forum to talk anything Connect IQ related" }
-"https://garmin.watchfacebuilder.com" = { name = "Watch Face Builder", description = "Build (or download) watch faces in the browser", closed_source = true }
 "https://github.com/AndrewKhassapov/connect-iq" = {}
 "https://github.com/Artaud/CIQ-Comm-failure-sample" = {}
 "https://github.com/Likenttt/garmin-games" = {}
@@ -743,27 +751,18 @@
 "https://github.com/acrossthekyle/garmin" = { description = "Collection of projects created over the years for Garmin watches." }
 "https://github.com/blotspot/garmin-device-specs" = {}
 "https://github.com/creacominc/connectiq-PowerFieldTests" = {}
-"https://github.com/cyberang3l/garmin-monkey-c-neovim-language-server" = {}
 "https://github.com/douglasr/connectiq-samples" = {}
 "https://github.com/ekutter/CIQTest" = {}
 "https://github.com/fagalto/ConnectIQ" = { description = "Collection of ConnectIQ apps" }
 "https://github.com/ferranlala/GarminApps" = {}
-"https://github.com/flocsy/VibraTest" = {}
-"https://github.com/garmin/connect-personal-api-python" = {}
 "https://github.com/garmin/connectiq-apps" = {}
-"https://github.com/google/open-location-code" = {}
 "https://github.com/iperformance/garmin-conect" = { description = "A collection of Connect IQ apps and libraries" }
 "https://github.com/jstringer1/garmin-connectiq" = {}
-"https://github.com/klimeryk/vim-monkey-c" = {}
 "https://github.com/rbsexton/workspace-ConnectIQ" = {}
 "https://github.com/simonl-ciq/GridReference" = {}
-"https://github.com/sunpazed/garmin-ciqsummit17" = { description = "A basic widget that displays tweets from #ciqsummit17" }
 "https://github.com/sunpazed/garmin-complicate" = { description = "An example application that demonstrates system6 complications" }
 "https://github.com/sunpazed/garmin-complicate-circle" = { description = "An example application that demonstrates system6 complications" }
 "https://github.com/sunpazed/garmin-waketest" = { description = "Watchface to verify timings, and poll frequency of `onUpdate()`" }
-"https://github.com/tinymetrix/client" = { name = "Tinymetrix", description = "Platform to keep tracked analytics on garmin apps (installs, uninstall, engagement, etc)" }
-"https://github.com/waterkip/connectiq-sdk-docker" = {}
-"https://github.com/wkusnierczyk/garmin-monkey-utils" = {}
 
 [garmin_data]
 "https://github.com/DynamicsNinja/garminconnect-js" = {}
@@ -781,6 +780,7 @@
 "https://github.com/etweisberg/garmin-connect-mcp" = {}
 "https://github.com/eye1/ai-garmin-trainer" = {}
 "https://github.com/fulippo/share-your-garmin-workout" = {}
+"https://github.com/garmin/connect-personal-api-python" = {}
 "https://github.com/hacdias/flowfit" = {}
 "https://github.com/jamiemitchellconsultants/MapToGarmin" = {}
 "https://github.com/jamiemitchellconsultants/RouteTimer" = {}
