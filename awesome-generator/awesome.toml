@@ -766,7 +766,7 @@
 "https://github.com/wkusnierczyk/garmin-monkey-utils" = {}
 
 [garmin_data]
-"https://activitymerge.com/" = { name = "ActivityMerge", description = "Merge split FIT files from Garmin, Wahoo, COROS & co. into one activity, client-side in the browser." }
+"https://activitymerge.com/" = { name = "ActivityMerge", description = "Merge split FIT files from Garmin, Wahoo, COROS & co. into one activity, client-side in the browser.", closed_source = true }
 "https://github.com/DynamicsNinja/garminconnect-js" = {}
 "https://github.com/KristianP26/ble-scale-sync" = {}
 "https://github.com/Nick2bad4u/FitFileViewer" = {}
