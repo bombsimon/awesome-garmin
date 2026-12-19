@@ -1,0 +1,14 @@
+# Table rows and TOML examples can't be wrapped.
+MD013:
+  tables: false
+  code_blocks: false
+# The same heading is used for older resources in several sections.
+MD024:
+  siblings_only: true
+# Needed to collapse older resources.
+MD033:
+  allowed_elements: [details, summary]
+# Descriptions come from the repositories and GitHub links bare URLs anyway.
+MD034: false
+# The pull request template has no title.
+MD041: false
