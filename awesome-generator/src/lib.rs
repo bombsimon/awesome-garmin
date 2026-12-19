@@ -264,7 +264,7 @@ pub async fn generate_readme(sample: Option<usize>) -> anyhow::Result<()> {
         updated_at: chrono::Utc::now().format("%Y-%m-%d").to_string(),
     };
 
-    println!("{}", hb.render("readme", &template)?);
+    print!("{}", hb.render("readme", &template)?);
 
     // Write fixes file if there are any issues to fix
     let fixes = Arc::try_unwrap(fixes).unwrap().into_inner()?;
@@ -357,6 +357,7 @@ fn resource_list_helper(
         if !inactive.is_empty() {
             output.push_str(&format!(
                 r#"
+
 ### Older resources
 
 <details>
@@ -391,7 +392,9 @@ fn resources_to_str(resources: &serde_json::Value, show_description: bool) -> St
                 let url = resource.get("url").and_then(|u| u.as_str()).unwrap_or("#");
                 let description = resource
                     .get("description")
-                    .and_then(|d| d.as_str().map(|v| v.replace("|", "-")));
+                    .and_then(|d| d.as_str())
+                    .map(table_cell_text)
+                    .unwrap_or_default();
                 let star_count = resource.get("star_count").and_then(|s| s.as_u64());
                 let last_updated = resource.get("last_updated").and_then(|l| l.as_str());
                 let is_archived = resource.get("is_archived").and_then(|a| a.as_bool());
@@ -402,41 +405,60 @@ fn resources_to_str(resources: &serde_json::Value, show_description: bool) -> St
                     .unwrap_or_default();
                 let closed_source_marker = if is_closed_source { "&nbsp;🔒" } else { "" };
 
-                output.push_str(&format!("| [{name}]({url}){closed_source_marker} "));
-
-                if show_description {
-                    if let Some(description) = description {
-                        output.push_str(&format!("| {description} "));
-                    } else {
-                        output.push_str("| ");
-                    }
-                }
-
-                let is_archived = if let Some(true) = is_archived {
+                let archived_marker = if is_archived == Some(true) {
                     "🗄️"
                 } else {
                     ""
                 };
 
-                if let Some(date) = last_updated {
-                    output.push_str(&format!("| {date}&nbsp;{is_archived} "));
-                } else {
-                    output.push_str("| {is_archived} ");
+                let last_updated = match last_updated {
+                    Some(date) if !date.is_empty() => format!("{date}&nbsp;{archived_marker}"),
+                    _ => archived_marker.to_string(),
+                };
+
+                let stars = match star_count {
+                    Some(stars) if stars > 0 => format!("⭐{stars}"),
+                    _ => String::new(),
+                };
+
+                let mut cells = vec![format!("[{name}]({url}){closed_source_marker}")];
+                if show_description {
+                    cells.push(description);
                 }
 
-                if let Some(stars) = star_count {
-                    output.push_str("| ");
-                    if stars > 0 {
-                        output.push_str(&format!("⭐{stars} "));
-                    }
-                }
+                cells.push(last_updated);
+                cells.push(stars);
 
-                output.push_str("|\n");
+                output.push_str(&table_row(&cells));
             }
         }
     }
 
-    output
+    output.trim_end().to_string()
+}
+
+/// Descriptions are written by others and can contain anything, so pipes are replaced to not end
+/// the cell and all whitespace, including newlines, is collapsed to keep the row on a single line.
+fn table_cell_text(text: &str) -> String {
+    text.replace('|', "-")
+        .split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ")
+}
+
+/// Every cell is always rendered, even if it's empty, so all rows get the same number of columns.
+fn table_row(cells: &[String]) -> String {
+    let mut row = String::new();
+    for cell in cells {
+        row.push_str("| ");
+        if !cell.is_empty() {
+            row.push_str(cell);
+            row.push(' ');
+        }
+    }
+
+    row.push_str("|\n");
+    row
 }
 
 /// Read the toml file and return the prased file as a [`TomlFile`].
@@ -953,6 +975,27 @@ mod test {
 
         assert!(output.contains("[Closed](https://example.com/closed)&nbsp;🔒 |"));
         assert!(output.contains("[Open](https://example.com/open) |"));
+    }
+
+    #[test]
+    fn rows_have_all_columns_without_repository_data() {
+        let resources = serde_json::json!([
+            { "name": "Site", "url": "https://example.com", "description": "A site", "last_updated": "" },
+            { "name": "Bare", "url": "https://example.com/bare" },
+        ]);
+
+        let with_description = super::resources_to_str(&resources, true);
+        let without_description = super::resources_to_str(&resources, false);
+
+        assert!(with_description.contains("| [Site](https://example.com) | A site | | |"));
+        assert!(with_description.contains("| [Bare](https://example.com/bare) | | | |"));
+        assert!(without_description.contains("| [Site](https://example.com) | | |"));
+    }
+
+    #[test]
+    fn description_whitespace_and_pipes_are_cleaned() {
+        assert_eq!(super::table_cell_text("  a |  b\n c "), "a - b c");
+        assert_eq!(super::table_cell_text("   "), "");
     }
 
     #[tokio::test]
