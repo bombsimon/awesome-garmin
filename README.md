@@ -12,8 +12,8 @@ and tools that integrate with the Garmin ecosystem and services.
 >
 > _This README was last generated at 2026-12-19_.
 
-Contributions are always welcome! See the [contribution guidelines] for what fits
-in the list and how to add it.
+Contributions are always welcome! See the [contribution guidelines] for what
+fits in the list and how to add it.
 
 Since many resources in this list are outdated, watch faces, widgets, data
 fields, and device apps with no activity in the past two years (from the file's
@@ -279,7 +279,6 @@ allow them to have minimal impact on the device’s battery life.
 | [connect-iq](https://github.com/fuebaer/connect-iq) | 2016&#x2011;01&#x2011;26&nbsp; | ⭐6 |
 | [z1_watchface](https://github.com/worksasdesigned/z1_watchface) | 2015&#x2011;08&#x2011;11&nbsp; | ⭐10 |
 
-
 </details>
 
 ## Data fields
@@ -296,7 +295,7 @@ the presentation.
 | [Connect-IQ-lap-max-speed](https://github.com/holubp/Connect-IQ-lap-max-speed) | Simple Garmin Connect IQ app to enable per-lap maximum speed for Garmin Fenix watches. | 2026&#x2011;12&#x2011;12&nbsp; | ⭐2 |
 | [walker](https://github.com/wwarby/walker) | A free data field for Garmin watches to provide stats for walking activities | 2026&#x2011;12&#x2011;11&nbsp; | ⭐70 |
 | [open-location-code](https://github.com/google/open-location-code) | Open Location Code is a library to generate short codes, called "plus codes", that can be used as digital addresses where street addresses don't exist. | 2026&#x2011;12&#x2011;07&nbsp; | ⭐4379 |
-| [ActivityMonitor](https://github.com/Bimtino/ActivityMonitor) | Garmin ConnectIQ activity data field for a round display.  Fenix 3 and D2 Bravo watches supported. | 2026&#x2011;12&#x2011;01&nbsp; | ⭐3 |
+| [ActivityMonitor](https://github.com/Bimtino/ActivityMonitor) | Garmin ConnectIQ activity data field for a round display. Fenix 3 and D2 Bravo watches supported. | 2026&#x2011;12&#x2011;01&nbsp; | ⭐3 |
 | [garmin-lastsplit](https://github.com/stirnim/garmin-lastsplit) | Last Split - a Garmin Connect IQ data field | 2026&#x2011;11&#x2011;28&nbsp; | ⭐1 |
 | [breadcrumb-garmin](https://github.com/pauljohnston2025/breadcrumb-garmin) | Garmin watch datafield that shows breadcrumb trail | 2026&#x2011;11&#x2011;23&nbsp; | ⭐25 |
 | [smart-cadence](https://gitlab.com/harryonline/smart-cadence) | Connect IQ display field cadence, distance/time when cadence 0 | 2026&#x2011;11&#x2011;09&nbsp; | |
@@ -309,7 +308,7 @@ the presentation.
 | [ORun](https://github.com/grafstrom/ORun) | Orienteering data-field for Garmin Connect IQ devices | 2026&#x2011;09&#x2011;26&nbsp; | ⭐3 |
 | [GarminSlopeDatafield](https://github.com/mizamae/GarminSlopeDatafield) | Datafield that shows the current slope (in %) that you are in | 2026&#x2011;08&#x2011;21&nbsp; | ⭐8 |
 | [Garmin-RunInstinctDF](https://github.com/Karth01/Garmin-RunInstinctDF) | A free open source datafield for the Instinct 3 45mm for running and hiking activities that I use. | 2026&#x2011;08&#x2011;17&nbsp; | ⭐1 |
-| [FitFieldWasterDF](https://github.com/flocsy/FitFieldWasterDF) |  | 2026&#x2011;03&#x2011;15&nbsp; | ⭐1 |
+| [FitFieldWasterDF](https://github.com/flocsy/FitFieldWasterDF) | | 2026&#x2011;03&#x2011;15&nbsp; | ⭐1 |
 | [BTHomeIQ](https://github.com/ray0711/BTHomeIQ) | ConnectIQ datafield for displaying and recording BTHome temperature broadcasts | 2025&#x2011;12&#x2011;14&nbsp; | ⭐4 |
 | [steps2fit](https://github.com/rgergely/steps2fit) | Garmin Connect IQ datafiled for counting steps during activities | 2025&#x2011;10&#x2011;25&nbsp; | ⭐10 |
 | [E-Bike-Edge-MultiField](https://github.com/maca88/E-Bike-Edge-MultiField) | Displays up to 10 data fields from an ANT+ LEV (Light Electronic Vehicle) device | 2025&#x2011;10&#x2011;19&nbsp; | ⭐18 |
@@ -320,7 +319,7 @@ the presentation.
 | [Fellrnrs-Datafield-ActiveLook](https://github.com/fellrnr/Fellrnrs-Datafield-ActiveLook) | Fellrnr's Modification of ActiveLook Garmin Datafield | 2025&#x2011;07&#x2011;30&nbsp; | |
 | [garmin-repafield](https://github.com/dyuri/garmin-repafield) | Garmin watch DataField for myself | 2025&#x2011;07&#x2011;19&nbsp; | ⭐5 |
 | [GarminDashboardBlock](https://github.com/bunnyhu/GarminDashboardBlock) | This is a garmin Edge cycling computer data field. Its purpose is to display more data in one place, overcoming the limitations of the factory one-block-one-data split. | 2025&#x2011;07&#x2011;16&nbsp; | ⭐1 |
-| [TempeField](https://github.com/maca88/TempeField) | Garmin application for Tempe sensor   | 2025&#x2011;07&#x2011;06&nbsp; | ⭐10 |
+| [TempeField](https://github.com/maca88/TempeField) | Garmin application for Tempe sensor | 2025&#x2011;07&#x2011;06&nbsp; | ⭐10 |
 | [anyaBike](https://github.com/mpl75/anyaBike) | Data field for cyclists who have their watch attached to their handlebars | 2025&#x2011;06&#x2011;25&nbsp; | ⭐4 |
 | [GarminSpeedBar](https://github.com/bunnyhu/GarminSpeedBar) | This is a garmin Edge 1050 data field. Color speed, average bar, compass and radar in one block. | 2025&#x2011;06&#x2011;07&nbsp; | |
 | [DaylightLeft](https://github.com/rconradharris/DaylightLeft) | Daylight Left DataField for Garmin ConnectIQ Watches | 2025&#x2011;05&#x2011;23&nbsp; | ⭐3 |
@@ -330,7 +329,7 @@ the presentation.
 | [ciq-battery-field](https://github.com/fabiobaltieri/ciq-battery-field) | Connect IQ field for battery level with Fit logging | 2025&#x2011;03&#x2011;19&nbsp; | ⭐3 |
 | [garmin-minutes-per-powerkilometer-field](https://github.com/christoph-lucas/garmin-minutes-per-powerkilometer-field) | A data field for Garmin devices that displays the minutes per power kilometer | 2025&#x2011;01&#x2011;31&nbsp; | ⭐1 |
 | [HikeFieldv2-forked](https://github.com/evilwombat/HikeFieldv2-forked) | Data Field for Garmin Watches | 2024&#x2011;12&#x2011;26&nbsp; | ⭐2 |
-| [polesteps](https://github.com/rgergely/polesteps) | This is a Connect IQ datafield for counting steps on compatible Garmin wearable devices when using trekking poles.  | 2024&#x2011;12&#x2011;19&nbsp; | ⭐6 |
+| [polesteps](https://github.com/rgergely/polesteps) | This is a Connect IQ datafield for counting steps on compatible Garmin wearable devices when using trekking poles. | 2024&#x2011;12&#x2011;19&nbsp; | ⭐6 |
 
 ### Older resources
 
@@ -378,18 +377,18 @@ the presentation.
 | [AuxHR](https://github.com/imgrant/AuxHR) | Connect IQ data field for secondary ANT+ heart rate monitor | 2021&#x2011;09&#x2011;13&nbsp;🗄️ | ⭐8 |
 | [PauseTimer-connectiq-cm](https://github.com/britiger/PauseTimer-connectiq-cm) | Same as https://github.com/britiger/PauseTimer-connectiq but sending Position to CriticalMaps | 2021&#x2011;01&#x2011;23&nbsp; | |
 | [GRun](https://github.com/markwmuller/GRun) | Configurable Garmin Watch datafield | 2020&#x2011;12&#x2011;21&nbsp;🗄️ | |
-| [connectiq-workout-datafields](https://github.com/sam-dumont/connectiq-workout-datafields) |  | 2020&#x2011;11&#x2011;25&nbsp; | ⭐2 |
+| [connectiq-workout-datafields](https://github.com/sam-dumont/connectiq-workout-datafields) | | 2020&#x2011;11&#x2011;25&nbsp; | ⭐2 |
 | [datafields](https://github.com/danielmitd/datafields) | garmin datafields (coverage) | 2020&#x2011;08&#x2011;29&nbsp; | ⭐2 |
 | [tempo-trainer](https://github.com/adamml/tempo-trainer) | A data field for Garmin devices which allows for training to a tempo | 2020&#x2011;05&#x2011;26&nbsp; | ⭐7 |
 | [data-field](https://github.com/dodor84/data-field) | Test data field | 2020&#x2011;05&#x2011;24&nbsp; | |
-| [garmin-swissgrid](https://github.com/stirnim/garmin-swissgrid) | Swissgrid - a Garmin Connect IQ data field  | 2020&#x2011;05&#x2011;05&nbsp; | |
+| [garmin-swissgrid](https://github.com/stirnim/garmin-swissgrid) | Swissgrid - a Garmin Connect IQ data field | 2020&#x2011;05&#x2011;05&nbsp; | |
 | [garmin-andytimer](https://github.com/stirnim/garmin-andytimer) | Andy Timer - a Garmin Connect IQ data field | 2020&#x2011;05&#x2011;05&nbsp; | |
 | [connect-iq-datafield-accurate-pace](https://github.com/matthiasmullie/connect-iq-datafield-accurate-pace) | Accurate Pace - a Garmin Connect IQ data field | 2020&#x2011;01&#x2011;17&nbsp; | |
 | [TrendPace](https://github.com/tobiaslj/TrendPace) | This data field shows the average pace for the past 30 seconds together with a trend indication | 2019&#x2011;11&#x2011;25&nbsp; | ⭐2 |
 | [connect-iq-datafield-calories-equivalent](https://github.com/matthiasmullie/connect-iq-datafield-calories-equivalent) | Calories Equivalent - a Garmin Connect IQ data field | 2019&#x2011;11&#x2011;06&nbsp; | ⭐1 |
 | [RunnersField](https://github.com/kopa/RunnersField) | A specialized data field for the Garmin Fenix 3 sports watch. | 2019&#x2011;07&#x2011;03&nbsp; | ⭐32 |
 | [edgecycle](https://github.com/davisben/edgecycle) | Cycling data field for Garmin Edge Devices | 2019&#x2011;04&#x2011;27&nbsp; | |
-| [larsBikeDatafields](https://github.com/larspnw/larsBikeDatafields) |  | 2019&#x2011;03&#x2011;07&nbsp; | |
+| [larsBikeDatafields](https://github.com/larspnw/larsBikeDatafields) | | 2019&#x2011;03&#x2011;07&nbsp; | |
 | [ciq-runpower](https://github.com/flowstatedev/ciq-runpower) | Run Power data field for Garmin Connect IQ watches | 2019&#x2011;01&#x2011;13&nbsp; | ⭐14 |
 | [PauseTimer-connectiq](https://github.com/britiger/PauseTimer-connectiq) | Pause Timer for Garmin Connect IQ | 2018&#x2011;12&#x2011;30&nbsp; | |
 | [PBike](https://github.com/mirko77/PBike) | Configurable Garmin FR645M datafield | 2018&#x2011;12&#x2011;23&nbsp; | ⭐1 |
@@ -397,8 +396,8 @@ the presentation.
 | [garmin-eta](https://github.com/bugjam/garmin-eta) | Simple data field for Garmin Connect IQ devices to show ETA (Estimated Time of Arrival) during a workout | 2018&#x2011;07&#x2011;08&nbsp; | ⭐1 |
 | [connectiq-PowerField](https://github.com/creacominc/connectiq-PowerField) | A data field for Edge devices that shows heart rate, cadence, and 7 average power values, peaks, and targets. | 2018&#x2011;01&#x2011;09&nbsp; | ⭐2 |
 | [CombiSpeed](https://github.com/ithiel01/CombiSpeed) | CombiSpeed | 2018&#x2011;01&#x2011;03&nbsp; | |
-| [Connect-iQ-CGM-datafield](https://github.com/snorrehu/Connect-iQ-CGM-datafield) |  | 2017&#x2011;11&#x2011;05&nbsp; | |
-| [405HR](https://github.com/janverley/405HR) | Forerunner 405 styled HR graph Connect IQ Data Field  | 2017&#x2011;09&#x2011;11&nbsp; | ⭐1 |
+| [Connect-iQ-CGM-datafield](https://github.com/snorrehu/Connect-iQ-CGM-datafield) | | 2017&#x2011;11&#x2011;05&nbsp; | |
+| [405HR](https://github.com/janverley/405HR) | Forerunner 405 styled HR graph Connect IQ Data Field | 2017&#x2011;09&#x2011;11&nbsp; | ⭐1 |
 | [Lap-average-vertical-speed](https://github.com/danipindado/Lap-average-vertical-speed) | Average vertical lap speed | 2017&#x2011;07&#x2011;19&nbsp; | ⭐1 |
 | [ColourHR](https://github.com/seajay/ColourHR) | Datafield for Garmin watches | 2017&#x2011;04&#x2011;12&nbsp; | ⭐2 |
 | [connectiq_laps_datafield](https://github.com/travisvitek/connectiq_laps_datafield) | ConnectIQ: simple lap history data field | 2017&#x2011;02&#x2011;27&nbsp; | ⭐1 |
@@ -421,7 +420,6 @@ the presentation.
 | [BikersField](https://github.com/kopa/BikersField) | A specialized data field for the Garmin Fenix 3 sports watch. | 2015&#x2011;11&#x2011;12&nbsp; | ⭐14 |
 | [chart-datafields](https://github.com/simonmacmullen/chart-datafields) | Connect IQ data fields | 2015&#x2011;10&#x2011;22&nbsp; | ⭐17 |
 | [HMFields](https://github.com/dmuino/HMFields) | Connect IQ Data Field for Fenix3 for running a half marathon. | 2015&#x2011;10&#x2011;11&nbsp; | ⭐8 |
-
 
 </details>
 
@@ -467,7 +465,7 @@ are also launchable at any time.
 | [ZuluTime](https://github.com/fhdeutschmann/ZuluTime) | ZuluTime Garmin Connect IQ app | 2026&#x2011;04&#x2011;01&nbsp; | |
 | [BatteryMonitor](https://github.com/SylvainGa/BatteryMonitor) | Garmin Battery Monitor Widget | 2026&#x2011;03&#x2011;09&nbsp; | ⭐5 |
 | [HabitTree](https://github.com/lkjh654/HabitTree) | Garmin widget that supports resisting bad habits by growing a tree | 2026&#x2011;03&#x2011;03&nbsp; | ⭐2 |
-| [Calculator](https://github.com/SylvainGa/Calculator) |  | 2026&#x2011;01&#x2011;03&nbsp; | ⭐5 |
+| [Calculator](https://github.com/SylvainGa/Calculator) | | 2026&#x2011;01&#x2011;03&nbsp; | ⭐5 |
 | [SolarStatus-Garmin](https://github.com/dividebysandwich/SolarStatus-Garmin) | A solar status display for the Garmin Epix | 2026&#x2011;01&#x2011;03&nbsp; | ⭐4 |
 | [authentificator](https://github.com/jurask/authentificator) | OTP authentificator for Garmin devices | 2026&#x2011;01&#x2011;02&nbsp; | ⭐7 |
 | [BikeLightsControl](https://github.com/maca88/BikeLightsControl) | Garmin widget for controlling ANT+ lights | 2025&#x2011;10&#x2011;08&nbsp; | ⭐22 |
@@ -516,7 +514,7 @@ are also launchable at any time.
 | [dcc-connectiq](https://github.com/geel97/dcc-connectiq) | EU Digital Covid Certificate for Garmin ConnectIQ | 2022&#x2011;01&#x2011;25&nbsp; | ⭐4 |
 | [WebRequestGlance-Widget](https://github.com/aronsommer/WebRequestGlance-Widget) | Modified version of the Garmin IQ Connect WebRequest sample | 2022&#x2011;01&#x2011;21&nbsp; | ⭐2 |
 | [WebRequestMultiple-Widget](https://github.com/aronsommer/WebRequestMultiple-Widget) | Garmin Connect IQ WebRequest sample with multiple WebRequests | 2022&#x2011;01&#x2011;08&nbsp; | ⭐3 |
-| [PregnancyWidget](https://github.com/markwmuller/PregnancyWidget) |  | 2021&#x2011;10&#x2011;31&nbsp;🗄️ | ⭐1 |
+| [PregnancyWidget](https://github.com/markwmuller/PregnancyWidget) | | 2021&#x2011;10&#x2011;31&nbsp;🗄️ | ⭐1 |
 | [MagneticDeclination](https://github.com/simonl-ciq/MagneticDeclination) | A Garmin Monkey C widget to show the magnetic declination at the current location and time. | 2021&#x2011;10&#x2011;29&nbsp; | ⭐2 |
 | [SimplyHeightWidget](https://github.com/simonl-ciq/SimplyHeightWidget) | A Garmin Connect IQ widget that shows the current height above a known altitude. | 2021&#x2011;10&#x2011;28&nbsp; | ⭐2 |
 | [AltitudeWidget](https://github.com/simonl-ciq/AltitudeWidget) | A Garmin Connect IQ widget to show the current altitude | 2021&#x2011;10&#x2011;28&nbsp; | ⭐1 |
@@ -558,7 +556,6 @@ are also launchable at any time.
 | [instrument-panel](https://github.com/simonmacmullen/instrument-panel) | ConnectIQ speedo | 2015&#x2011;04&#x2011;29&nbsp; | ⭐5 |
 | [hr-widget](https://github.com/simonmacmullen/hr-widget) | Connect IQ heart rate widget | 2015&#x2011;04&#x2011;26&nbsp; | ⭐27 |
 
-
 </details>
 
 ## Device Apps
@@ -586,7 +583,7 @@ FIT files.
 | [connectiq-app-glidersk](https://github.com/cedric-dufour/connectiq-app-glidersk) | The Glider Swiss Knife for Garmin ConnectIQ devices [GPLv3] | 2026&#x2011;11&#x2011;20&nbsp;🗄️ | ⭐7 |
 | [garmin-padel](https://github.com/pedrorijo91/garmin-padel) | padel scorekeeper garmin watch app | 2026&#x2011;11&#x2011;19&nbsp; | ⭐6 |
 | [wormnav](https://github.com/andan67/wormnav) | Track navigation for Garmin watches | 2026&#x2011;11&#x2011;15&nbsp; | ⭐17 |
-| [Meditate](https://github.com/floriangeigl/Meditate) | Free Meditation & Breathwork app for Garmin watches. Published in Garmin Connect IQ store at https://apps.garmin.com/apps/e6f3f3d2-3ea6-4ec1-81a5-977c708eb75b - reincarnation of the app developed by vtrifonov and dliedke.  | 2026&#x2011;11&#x2011;13&nbsp; | ⭐10 |
+| [Meditate](https://github.com/floriangeigl/Meditate) | Free Meditation & Breathwork app for Garmin watches. Published in Garmin Connect IQ store at https://apps.garmin.com/apps/e6f3f3d2-3ea6-4ec1-81a5-977c708eb75b - reincarnation of the app developed by vtrifonov and dliedke. | 2026&#x2011;11&#x2011;13&nbsp; | ⭐10 |
 | [garmin-curling](https://github.com/phil-mitchell/garmin-curling) | A curling activity tracker for Garmin devices | 2026&#x2011;11&#x2011;10&nbsp; | ⭐1 |
 | [fta-garmin-companion](https://github.com/333fred/fta-garmin-companion) | Android and Garmin watch apps for monitoring FIRST Robotics Competition field status. | 2026&#x2011;11&#x2011;09&nbsp; | ⭐1 |
 | [low-battery-mode](https://github.com/rexMingla/low-battery-mode) | Garmin Connect Monkey C Application for lower battery mode in longer activities (ie. Ironman) | 2026&#x2011;11&#x2011;09&nbsp; | ⭐2 |
@@ -609,7 +606,7 @@ FIT files.
 | [Meditate](https://github.com/dliedke/Meditate) | [App no longer mainteined] - Totally free application developed by vtrifonov and compiled/enhanced for newer Garmin watch models by dliedke. Published in Garmin Connect IQ store at https://apps.garmin.com/en-US/apps/c5fc5ea5-7d12-4fb9-be9c-701663a39db7 | 2026&#x2011;05&#x2011;19&nbsp; | ⭐4 |
 | [RoseOfWind](https://github.com/fabrikant/RoseOfWind) | Connect iq weather widget | 2026&#x2011;05&#x2011;12&nbsp; | ⭐1 |
 | [Persian-Calendar-for-Garmin-Watch](https://github.com/ariosavi/Persian-Calendar-for-Garmin-Watch) | Persian-Calendar for Garmin Watch | 2026&#x2011;04&#x2011;23&nbsp; | ⭐2 |
-| [TAKWatch-IQ](https://github.com/TDF-PL/TAKWatch-IQ) | TAKWatch-IQ is a Garmin ConnectIQ application that integrates ATAK with Garmin devices  | 2026&#x2011;04&#x2011;17&nbsp; | ⭐62 |
+| [TAKWatch-IQ](https://github.com/TDF-PL/TAKWatch-IQ) | TAKWatch-IQ is a Garmin ConnectIQ application that integrates ATAK with Garmin devices | 2026&#x2011;04&#x2011;17&nbsp; | ⭐62 |
 | [wayfinder](https://github.com/blackshadev/wayfinder) | Garmin connect app for finding your way on the water | 2026&#x2011;03&#x2011;29&nbsp; | ⭐2 |
 | [garmin-agv-skating](https://github.com/adekkpl/garmin-agv-skating) | Garmin app with aggressive inline skating activity | 2026&#x2011;03&#x2011;11&nbsp; | |
 | [DiscGolf](https://github.com/marvik37/DiscGolf) | Disc golf app | 2026&#x2011;03&#x2011;01&nbsp; | ⭐4 |
@@ -619,7 +616,7 @@ FIT files.
 | [trainasone-connectiq](https://github.com/TrainAsONE/trainasone-connectiq) | TrainAsONE Garmin workout download app (Connect IQ) app | 2025&#x2011;10&#x2011;27&nbsp; | ⭐25 |
 | [anysport](https://github.com/calugj/anysport) | Any Sport ULTRA allows for recording activities using all the native sport profiles that are supported by Garmin, even if not natively supported by your device. | 2025&#x2011;09&#x2011;28&nbsp; | ⭐8 |
 | [ultiCount](https://github.com/K4pes/ultiCount) | Keep track of scores and gender ratios during games of Ultimate Frisbee | 2025&#x2011;09&#x2011;26&nbsp; | ⭐5 |
-| [myvariolite](https://github.com/ydutertre/myvariolite) |  | 2025&#x2011;08&#x2011;16&nbsp; | ⭐2 |
+| [myvariolite](https://github.com/ydutertre/myvariolite) | | 2025&#x2011;08&#x2011;16&nbsp; | ⭐2 |
 | [Garmin-Contrast-Shower](https://github.com/aiMonster/Garmin-Contrast-Shower) | An application for Garmin watches to take a contrast shower | 2025&#x2011;07&#x2011;23&nbsp; | ⭐20 |
 | [garmin-gotchi](https://github.com/Gualor/garmin-gotchi) | Tamagotchi Gen 1 Emulator for Garmin Instinct 3. | 2025&#x2011;07&#x2011;20&nbsp; | ⭐18 |
 | [S2C](https://github.com/flori/S2C) | App for Garmin Edge computing cadence from speed | 2025&#x2011;07&#x2011;11&nbsp; | |
@@ -654,7 +651,7 @@ FIT files.
 | [Garmin_AcesUp](https://github.com/kzibart/Garmin_AcesUp) | Garmin Connect IQ Game Aces Up | 2024&#x2011;12&#x2011;02&nbsp; | ⭐1 |
 | [monky](https://github.com/vladmunteanu/monky) | Virtual Pet Simulation game with built-in minigames for Garmin vivoactive series | 2024&#x2011;12&#x2011;01&nbsp; | ⭐7 |
 | [GarminQ](https://github.com/BleachDev/GarminQ) | Highly customizable Daily Diary app for Garmin watches with a built in data visualizer. | 2024&#x2011;11&#x2011;25&nbsp; | ⭐10 |
-| [Yet-Another-Sailing-App](https://github.com/Laverlin/Yet-Another-Sailing-App) | Sailing application for Garmin smartwatches  | 2024&#x2011;11&#x2011;03&nbsp; | ⭐28 |
+| [Yet-Another-Sailing-App](https://github.com/Laverlin/Yet-Another-Sailing-App) | Sailing application for Garmin smartwatches | 2024&#x2011;11&#x2011;03&nbsp; | ⭐28 |
 | [SnakeIQ](https://github.com/mazefest/SnakeIQ) | Simple snake game created for Garmin Connect IQ capable devices. | 2024&#x2011;10&#x2011;26&nbsp; | ⭐3 |
 | [garmin-football-ref-watch](https://github.com/DaWenning/garmin-football-ref-watch) | Garmin Monkey C Application for Football Referees | 2024&#x2011;10&#x2011;17&nbsp; | |
 | [StepGetterWatch](https://github.com/gergo225/StepGetterWatch) | App for Garmin watches to get detailed information about your steps | 2024&#x2011;09&#x2011;06&nbsp; | ⭐1 |
@@ -697,15 +694,15 @@ FIT files.
 | [GarminCallControls](https://github.com/n-lahmi/GarminCallControls) | Allows you to controls ongoing calls from your Garmin smart watch/device | 2021&#x2011;03&#x2011;10&nbsp; | ⭐3 |
 | [MapOfflineGPS](https://github.com/tskf/MapOfflineGPS) | Map around current position - Connect IQ - DataField | 2021&#x2011;02&#x2011;16&nbsp; | ⭐4 |
 | [TestHrv](https://github.com/vtrifonov-esfiddle/TestHrv) | Heart rate variability app for Garmin smartwatches | 2021&#x2011;01&#x2011;13&nbsp; | ⭐53 |
-| [GarMenu_GarminConnectIQApp](https://github.com/KatieXC/GarMenu_GarminConnectIQApp) |  | 2020&#x2011;12&#x2011;24&nbsp; | ⭐2 |
+| [GarMenu_GarminConnectIQApp](https://github.com/KatieXC/GarMenu_GarminConnectIQApp) | | 2020&#x2011;12&#x2011;24&nbsp; | ⭐2 |
 | [ebikeApp](https://github.com/MarkusDatgloi/ebikeApp) | An app allowing Garmin watches to show information about a Shimano STEPS ebike. | 2020&#x2011;11&#x2011;26&nbsp; | ⭐4 |
 | [whats-the-score](https://github.com/KieranDotCo/whats-the-score) | Forerunner 230 app for tracking a simple score. | 2020&#x2011;10&#x2011;15&nbsp; | |
 | [Ticker](https://github.com/filarl/Ticker) | Garmin watch app for simple sail race timing | 2020&#x2011;08&#x2011;25&nbsp; | ⭐1 |
 | [Connect-IQ-Work-Timer](https://github.com/weavercm/Connect-IQ-Work-Timer) | Keep track of your work time | 2020&#x2011;08&#x2011;18&nbsp; | |
-| [garmin_app](https://github.com/Siratigui/garmin_app) |  | 2020&#x2011;08&#x2011;15&nbsp; | |
+| [garmin_app](https://github.com/Siratigui/garmin_app) | | 2020&#x2011;08&#x2011;15&nbsp; | |
 | [garmin](https://github.com/Tkadla-GSG/garmin) | Collection of apps for Garmin wearable hardware written in Monkey C | 2020&#x2011;08&#x2011;13&nbsp; | ⭐7 |
-| [SprintPace](https://github.com/jmnorma/SprintPace) | A part of Garmin's 2020 Connect IQ Challenge, SplitPace is a watch app developed to help athletes measure their sprint pace splits while working out alone. [Language: Monkey C]  | 2020&#x2011;08&#x2011;07&nbsp; | |
-| [SimonGame](https://github.com/eferreyr/SimonGame) |  | 2020&#x2011;08&#x2011;07&nbsp; | ⭐1 |
+| [SprintPace](https://github.com/jmnorma/SprintPace) | A part of Garmin's 2020 Connect IQ Challenge, SplitPace is a watch app developed to help athletes measure their sprint pace splits while working out alone. [Language: Monkey C] | 2020&#x2011;08&#x2011;07&nbsp; | |
+| [SimonGame](https://github.com/eferreyr/SimonGame) | | 2020&#x2011;08&#x2011;07&nbsp; | ⭐1 |
 | [Garmin-App](https://github.com/ROSENET-BTU/Garmin-App) | Mobile App for Garmin Forerunner 235 | 2020&#x2011;08&#x2011;02&nbsp; | ⭐1 |
 | [GarminWebRequestTest](https://github.com/abs0/GarminWebRequestTest) | Simple app to demonstrate makeWebRequest() regression in Garmin ConnectIQ 2.3.X SDK *nix simulator | 2020&#x2011;07&#x2011;30&nbsp; | ⭐11 |
 | [GarminSailing](https://github.com/valgit/GarminSailing) | Sailing App for Garmin Connect IQ | 2020&#x2011;07&#x2011;23&nbsp; | ⭐1 |
@@ -717,15 +714,15 @@ FIT files.
 | [tabataTimer](https://github.com/danielsiwiec/tabataTimer) | A tabata timer for garmin watches | 2020&#x2011;06&#x2011;15&nbsp; | ⭐10 |
 | [TackingMaster](https://github.com/SverreWisloff/TackingMaster) | A sailing-app for Garmin watch | 2020&#x2011;06&#x2011;06&nbsp; | ⭐14 |
 | [garmin-inline-skating](https://github.com/sw-samuraj/garmin-inline-skating) | Garmin Connect IQ app for tracking of Inline Skating. | 2020&#x2011;05&#x2011;25&nbsp; | ⭐1 |
-| [connectiq-islamic-calendar](https://github.com/slipperybee/connectiq-islamic-calendar) |  | 2020&#x2011;05&#x2011;01&nbsp; | |
-| [connectiq-jewish-calendar](https://github.com/slipperybee/connectiq-jewish-calendar) |  | 2020&#x2011;05&#x2011;01&nbsp; | ⭐3 |
+| [connectiq-islamic-calendar](https://github.com/slipperybee/connectiq-islamic-calendar) | | 2020&#x2011;05&#x2011;01&nbsp; | |
+| [connectiq-jewish-calendar](https://github.com/slipperybee/connectiq-jewish-calendar) | | 2020&#x2011;05&#x2011;01&nbsp; | ⭐3 |
 | [garmin_tomato_clock](https://github.com/alfonso-orta/garmin_tomato_clock) | Application for Garmin Vivoactive 4 that implement a Pomodoro Clock | 2020&#x2011;04&#x2011;11&nbsp; | ⭐2 |
 | [WeatherApp](https://github.com/valgit/WeatherApp) | Weather Appfor Garmin Watches | 2020&#x2011;04&#x2011;07&nbsp; | |
 | [tea-timer](https://github.com/ldscavo/tea-timer) | A watch app for Garmin vivoactive3 smartwatches to keep track of tea brewing times and temperatures. | 2020&#x2011;01&#x2011;09&nbsp; | |
 | [CPR-Timer](https://github.com/lukasbeckercode/CPR-Timer) | A Garmin Connect App for CPR | 2020&#x2011;01&#x2011;07&nbsp; | |
 | [CatFacts](https://github.com/Tamarpe/CatFacts) | A garmin widget that generates cat facts to your watch | 2019&#x2011;10&#x2011;23&nbsp; | |
-| [uPaddle](https://github.com/quickdk/uPaddle) | Code for the Garmin Connect IQ uPaddle  app | 2019&#x2011;10&#x2011;20&nbsp; | ⭐1 |
-| [DogTracker](https://github.com/mikkosh/DogTracker) | Garmin Connect IQ DogTracker application. Enables real time tracking of multiple dogs from a Web interface.  | 2019&#x2011;07&#x2011;11&nbsp; | ⭐6 |
+| [uPaddle](https://github.com/quickdk/uPaddle) | Code for the Garmin Connect IQ uPaddle app | 2019&#x2011;10&#x2011;20&nbsp; | ⭐1 |
+| [DogTracker](https://github.com/mikkosh/DogTracker) | Garmin Connect IQ DogTracker application. Enables real time tracking of multiple dogs from a Web interface. | 2019&#x2011;07&#x2011;11&nbsp; | ⭐6 |
 | [ShopListApp](https://github.com/jimmycaille/ShopListApp) | Garmin watch app/activity | 2019&#x2011;02&#x2011;02&nbsp; | ⭐1 |
 | [ManualHR](https://github.com/harknus/ManualHR) | Source code for the ConnectIQ app Manual HR - primarily designed for Fenix 3 | 2018&#x2011;12&#x2011;24&nbsp; | |
 | [garmin-tplink-cloud-control](https://github.com/blaskovicz/garmin-tplink-cloud-control) | Control and visualize the state of your TPLink Cloud / Kasa devices from your Garmin Wearable. | 2018&#x2011;12&#x2011;21&nbsp; | |
@@ -734,7 +731,7 @@ FIT files.
 | [Garmin_pomodoro](https://github.com/sohaeb/Garmin_pomodoro) | SImple Timer app for Garmin Watch Forerunner 235 | 2018&#x2011;10&#x2011;04&nbsp; | |
 | [CIQChecklist](https://github.com/jravey7/CIQChecklist) | Create executable checklists for Garmin smart watches using your phone | 2018&#x2011;09&#x2011;16&nbsp; | |
 | [connect-iq-totp](https://github.com/pchng/connect-iq-totp) | Garmin Connect IQ TOTP App (PoC) | 2018&#x2011;08&#x2011;21&nbsp; | ⭐1 |
-| [rep_track_react_native](https://github.com/anickle060193/rep_track_react_native) |  | 2018&#x2011;08&#x2011;11&nbsp; | |
+| [rep_track_react_native](https://github.com/anickle060193/rep_track_react_native) | | 2018&#x2011;08&#x2011;11&nbsp; | |
 | [connectiq-ido](https://github.com/IrishMarineInstitute/connectiq-ido) | An Integrated Digital Ocean app on the ConnectIQ platform | 2018&#x2011;06&#x2011;05&nbsp; | |
 | [Garmin_vivoactiveHR](https://github.com/nubissurveying/Garmin_vivoactiveHR) | a garmin app that send accelerometer data to smart phone. Need to work with mobile apps | 2018&#x2011;05&#x2011;14&nbsp; | |
 | [fitnessTimer](https://github.com/danielsiwiec/fitnessTimer) | Fitness timer | 2018&#x2011;04&#x2011;20&nbsp; | ⭐2 |
@@ -743,7 +740,7 @@ FIT files.
 | [Stretch](https://github.com/HerrRiebmann/Stretch) | Timer-App for stretching | 2017&#x2011;12&#x2011;13&nbsp; | ⭐6 |
 | [doughnuts-burnt](https://github.com/noln/doughnuts-burnt) | A simple Garmin Connect IQ app for the Fenix 5X fitness GPS watch that shows the number of doughnuts burnt so far today. | 2017&#x2011;12&#x2011;03&nbsp; | ⭐2 |
 | [commute-tracker](https://github.com/gatkin/commute-tracker) | Source code for the Commute Tracker Garmin Connect IQ wearable app | 2017&#x2011;11&#x2011;19&nbsp; | ⭐18 |
-| [Garmin-Sudoku-Watch-App](https://github.com/tanvir-dhanjal/Garmin-Sudoku-Watch-App) | Sodoku App for Garmin Smart Watch - Published in Connect IQ App store - Monkey C  | 2017&#x2011;08&#x2011;02&nbsp; | ⭐1 |
+| [Garmin-Sudoku-Watch-App](https://github.com/tanvir-dhanjal/Garmin-Sudoku-Watch-App) | Sodoku App for Garmin Smart Watch - Published in Connect IQ App store - Monkey C | 2017&#x2011;08&#x2011;02&nbsp; | ⭐1 |
 | [connectiq-watchapps](https://github.com/johnnyw3/connectiq-watchapps) | My Things For Garmin Connect IQ | 2017&#x2011;05&#x2011;29&nbsp; | ⭐9 |
 | [ConnectIQ](https://github.com/hansiglaser/ConnectIQ) | Collection of Garmin Connect IQ apps | 2017&#x2011;04&#x2011;29&nbsp; | ⭐17 |
 | [garmin-checkpoint](https://github.com/eden159/garmin-checkpoint) | For people who want to know when the next checkpoint for a competition is | 2017&#x2011;04&#x2011;26&nbsp; | ⭐1 |
@@ -766,7 +763,6 @@ FIT files.
 | [GolfApp](https://github.com/Cybermite/GolfApp) | Garmin connect iq competition | 2014&#x2011;10&#x2011;25&nbsp; | |
 | [helicopter-iq](https://github.com/breber/helicopter-iq) | Helicopter game for Garmin | 2014&#x2011;10&#x2011;19&nbsp; | |
 
-
 </details>
 
 ## Audio content providers
@@ -779,7 +775,6 @@ listen to their music, podcasts, and audio-books on the go.
 | Name | Description | Last&nbsp;updated | Stars |
 | ---- | ----------- | ----------------- | ----- |
 | [SubMusic](https://github.com/memen45/SubMusic) | Sync music and podcasts to your Garmin watch from your own SubSonic or Ampache server | 2024&#x2011;01&#x2011;30&nbsp; | ⭐175 |
-
 
 ## Barrels
 
@@ -800,14 +795,13 @@ Connect IQ Projects.
 | [GarminBytePacking](https://github.com/mannyray/GarminBytePacking) | Garmin library that adds functions for manipulating ByteArrays, Floats, Doubles and Longs | 2025&#x2011;02&#x2011;27&nbsp; | |
 | [OPN-MonkeyC](https://gitlab.com/waterkip/opn-monkeyc) | A MonkeyC Barrel for OPN / Waterkip projects | 2025&#x2011;01&#x2011;31&nbsp; | ⭐1 |
 | [ciqtools-graphing](https://github.com/douglasr/ciqtools-graphing) | A clone of the graphing functionality present within Garmin devices natively | 2024&#x2011;05&#x2011;09&nbsp; | ⭐5 |
-| [AntAssetTracker](https://github.com/mikkosh/AntAssetTracker) |  AntAssetTracker ConnectIQ module for communicating with devices supporting  Ant Asset Tracker profile such as Garmin Astro or other Dog trackers. | 2023&#x2011;12&#x2011;09&nbsp; | ⭐1 |
+| [AntAssetTracker](https://github.com/mikkosh/AntAssetTracker) | AntAssetTracker ConnectIQ module for communicating with devices supporting Ant Asset Tracker profile such as Garmin Astro or other Dog trackers. | 2023&#x2011;12&#x2011;09&nbsp; | ⭐1 |
 | [WidgetBarrel](https://github.com/hurenkam/WidgetBarrel) | Widgets and drawing primitives library for Garmin Connect IQ Watch Faces | 2023&#x2011;10&#x2011;27&nbsp; | ⭐11 |
 | [garmin-ciq-page-indicator](https://github.com/Likenttt/garmin-ciq-page-indicator) | Garmin CIQ Page Indicator（Native-like）Base on sample Primates | 2023&#x2011;07&#x2011;25&nbsp; | ⭐2 |
 | [MonkeyInject](https://github.com/gcaufield/MonkeyInject) | A dependency injection framework for Connect IQ | 2023&#x2011;04&#x2011;04&nbsp;🗄️ | ⭐1 |
-| [CriticalMapsAPIBarrel](https://github.com/britiger/CriticalMapsAPIBarrel) | CriticalMapsAPI Monkey C Barrel for ConnectIQ  | 2020&#x2011;10&#x2011;24&nbsp; | ⭐2 |
+| [CriticalMapsAPIBarrel](https://github.com/britiger/CriticalMapsAPIBarrel) | CriticalMapsAPI Monkey C Barrel for ConnectIQ | 2020&#x2011;10&#x2011;24&nbsp; | ⭐2 |
 | [MonkeyTest](https://github.com/gcaufield/MonkeyTest) | A ConnectIQ Testing and Mocking framework. | 2020&#x2011;10&#x2011;18&nbsp; | ⭐1 |
 | [ConnectIqDataPickers](https://github.com/vtrifonov-esfiddle/ConnectIqDataPickers) | Garmin Connect IQ data picker barrels | 2018&#x2011;03&#x2011;17&nbsp; | ⭐11 |
-
 
 ## Companion apps
 
@@ -830,7 +824,6 @@ device directly.
 | [mHealth-Project](https://github.com/AldoSusanto/mHealth-Project) | Development of Android app with Garmin Smartwatch that helps researchers track subject activity | 2019&#x2011;06&#x2011;23&nbsp; | ⭐1 |
 | [SensorTriggerIQ](https://github.com/Cougargriff/SensorTriggerIQ) | Companion watch app for Sensor Triggers | 2019&#x2011;03&#x2011;24&nbsp; | |
 | [OBD2Reader](https://github.com/robertmpowell/OBD2Reader) | Hack ISU fall 2017 OBD2 reader Android and Garmin Connect IQ app. | 2017&#x2011;10&#x2011;22&nbsp; | ⭐1 |
-
 
 ## Tools
 
@@ -858,7 +851,7 @@ tools, testing and tools to create fonts and graphics.
 | [tree-sitter-monkey-c](https://github.com/bombsimon/tree-sitter-monkey-c) | Tree-sitter implementation for Monkey C | 2026&#x2011;07&#x2011;19&nbsp; | |
 | [monkeyc-optimizer.nvim](https://github.com/bombsimon/monkeyc-optimizer.nvim) | Bridge between garmin-monkeyc.nvim and markw65/monkeyc-optimizer | 2026&#x2011;07&#x2011;19&nbsp; | ⭐1 |
 | [docker-connectiq](https://github.com/kalemena/docker-connectiq) | Garmin Tools - Connect IQ SDK and Eclipse IDE plugins as a Docker container | 2026&#x2011;07&#x2011;16&nbsp; | ⭐36 |
-| [fontbm](https://github.com/vladimirgamalyan/fontbm) |  BMFont compatible, cross-platform (Linux/macOS/Windows) command line bitmap font generator (FreeType2 based). | 2026&#x2011;07&#x2011;15&nbsp; | ⭐310 |
+| [fontbm](https://github.com/vladimirgamalyan/fontbm) | BMFont compatible, cross-platform (Linux/macOS/Windows) command line bitmap font generator (FreeType2 based). | 2026&#x2011;07&#x2011;15&nbsp; | ⭐310 |
 | [msdf-bmfont-xml](https://github.com/soimy/msdf-bmfont-xml) | Generate BMFont texture and spec XML using msdfgen | 2026&#x2011;05&#x2011;15&nbsp; | ⭐364 |
 | [GarminSportsDev](https://github.com/flocsy/GarminSportsDev) | App for CIQ developers to examine SPORT and SUB_SPORT values | 2026&#x2011;03&#x2011;15&nbsp; | ⭐2 |
 | [VibraTest](https://github.com/flocsy/VibraTest) | vibration and tone tester for Garmin developers | 2026&#x2011;03&#x2011;15&nbsp; | ⭐2 |
@@ -880,11 +873,10 @@ tools, testing and tools to create fonts and graphics.
 | [MonkeyContainer](https://github.com/gcaufield/MonkeyContainer) | A Docker Image for headless Connect IQ Development | 2020&#x2011;10&#x2011;02&nbsp; | ⭐4 |
 | [vim-monkey-c](https://github.com/klimeryk/vim-monkey-c) | Vim syntax for Monkey C language. | 2017&#x2011;04&#x2011;09&nbsp; | ⭐9 |
 | [connectiq-monkeyc](https://github.com/blackdogit/connectiq-monkeyc) | Various tools for Garmin Connect IQ | 2015&#x2011;03&#x2011;28&nbsp; | ⭐15 |
-| [Bitmap Font Generator](https://www.angelcode.com/products/bmfont) | Generate bitmap fonts from TrueType fonts | &nbsp; |
-| [JiaKe.app Garmin Mockup](https://jiake.app)&nbsp;🔒 | Garmin watch screenshot mockups generator | &nbsp; |
-| [VS Code Monkey C](https://marketplace.visualstudio.com/items?itemName=garmin.monkey-c)&nbsp;🔒 | Official VS Code extension for Monkey C | &nbsp; |
-| [Watch Face Builder](https://garmin.watchfacebuilder.com)&nbsp;🔒 | Build (or download) watch faces in the browser | &nbsp; |
-
+| [Bitmap Font Generator](https://www.angelcode.com/products/bmfont) | Generate bitmap fonts from TrueType fonts | | |
+| [JiaKe.app Garmin Mockup](https://jiake.app)&nbsp;🔒 | Garmin watch screenshot mockups generator | | |
+| [VS Code Monkey C](https://marketplace.visualstudio.com/items?itemName=garmin.monkey-c)&nbsp;🔒 | Official VS Code extension for Monkey C | | |
+| [Watch Face Builder](https://garmin.watchfacebuilder.com)&nbsp;🔒 | Build (or download) watch faces in the browser | | |
 
 ## Miscellaneous
 
@@ -899,7 +891,7 @@ repositories with several types of apps.
 | [connectiq-apps](https://github.com/garmin/connectiq-apps) | A collection of Connect IQ apps. | 2025&#x2011;01&#x2011;08&nbsp; | ⭐599 |
 | [MonkeyAOC](https://github.com/YAWNICK/MonkeyAOC) | [Advent of Code](https://adventofcode.com) in Monkey C | 2024&#x2011;12&#x2011;03&nbsp; | ⭐4 |
 | [connect-iq](https://github.com/AndrewKhassapov/connect-iq) | Creating a Garmin watch-face 101 | 2024&#x2011;11&#x2011;14&nbsp; | ⭐82 |
-| [NextMatchReminder](https://github.com/ZachXu/NextMatchReminder) | Garmin Application including WatchFace project ,Widget project and a share lib which synchronizing data  | 2024&#x2011;10&#x2011;14&nbsp; | ⭐1 |
+| [NextMatchReminder](https://github.com/ZachXu/NextMatchReminder) | Garmin Application including WatchFace project ,Widget project and a share lib which synchronizing data | 2024&#x2011;10&#x2011;14&nbsp; | ⭐1 |
 | [garmin-complicate-circle](https://github.com/sunpazed/garmin-complicate-circle) | An example application that demonstrates system6 complications | 2024&#x2011;08&#x2011;30&nbsp; | ⭐5 |
 | [garmin-complicate](https://github.com/sunpazed/garmin-complicate) | An example application that demonstrates system6 complications | 2024&#x2011;07&#x2011;12&nbsp; | ⭐9 |
 | [connectiq-samples](https://github.com/douglasr/connectiq-samples) | Connect IQ sample apps, libraries and code snippets | 2024&#x2011;03&#x2011;12&nbsp; | ⭐81 |
@@ -915,9 +907,8 @@ repositories with several types of apps.
 | [connectiq](https://github.com/Peterdedecker/connectiq) | Garmin Connect IQ Sample Projects | 2019&#x2011;03&#x2011;26&nbsp; | ⭐46 |
 | [connectiq-PowerFieldTests](https://github.com/creacominc/connectiq-PowerFieldTests) | unit tests for connectiq-PowerField | 2017&#x2011;10&#x2011;22&nbsp; | |
 | [garmin-public](https://github.com/Shmuma/garmin-public) | Opensource for Garmin devices | 2015&#x2011;05&#x2011;13&nbsp; | ⭐5 |
-| [Connect IQ developer forum](https://forums.garmin.com/developer/connect-iq) | Forum to talk anything Connect IQ related | &nbsp; |
-| [Official Garmin developer site](https://developer.garmin.com/connect-iq/overview) | Information about Garmin development and the Monkey C language | &nbsp; |
-
+| [Connect IQ developer forum](https://forums.garmin.com/developer/connect-iq) | Forum to talk anything Connect IQ related | | |
+| [Official Garmin developer site](https://developer.garmin.com/connect-iq/overview) | Information about Garmin development and the Monkey C language | | |
 
 ## Garmin Data
 
@@ -956,7 +947,7 @@ Monkey C or Connect IQ app development.
 | [Inreach-Mapshare](https://github.com/OpenGIS/Inreach-Mapshare) | Display Your Live inReach MapShare Data on Your WordPress Site | 2026&#x2011;09&#x2011;05&nbsp; | ⭐12 |
 | [RouteTimer](https://github.com/jamiemitchellconsultants/RouteTimer) | Predicts cycling route times from your own power history and a physics simulation over the elevation profile — self-hosted, .NET/Blazor/PostgreSQL. | 2026&#x2011;08&#x2011;31&nbsp; | |
 | [MapToGarmin](https://github.com/jamiemitchellconsultants/MapToGarmin) | Convert a Google Maps route to a Garmin GPX course, entirely client-side | 2026&#x2011;08&#x2011;24&nbsp; | |
-| [garmin-connect-mcp](https://github.com/etweisberg/garmin-connect-mcp) | Garmin Connect MCP  | 2026&#x2011;07&#x2011;12&nbsp; | ⭐46 |
+| [garmin-connect-mcp](https://github.com/etweisberg/garmin-connect-mcp) | Garmin Connect MCP | 2026&#x2011;07&#x2011;12&nbsp; | ⭐46 |
 | [garth](https://github.com/matin/garth) | [DEPRECATED] Garmin SSO auth + Connect Python client | 2026&#x2011;06&#x2011;09&nbsp; | ⭐821 |
 | [garminexport](https://github.com/petergardfjall/garminexport) | [DEPRECATED] Garmin Connect activity exporter and backup tool | 2026&#x2011;05&#x2011;19&nbsp; | ⭐561 |
 | [share-your-garmin-workout](https://github.com/fulippo/share-your-garmin-workout) | Chrome extension to share your Garmin Connect workout with your friends | 2026&#x2011;05&#x2011;04&nbsp; | ⭐27 |
@@ -964,8 +955,6 @@ Monkey C or Connect IQ app development.
 | [garmin-fetch](https://github.com/nicohlr/garmin-fetch) | GUI desktop application built to streamline the process of fetching activity data from Garmin Connect. | 2023&#x2011;09&#x2011;08&nbsp; | ⭐1 |
 | [Garmin-Connect-Workout-and-Schedule-creator](https://github.com/sydspost/Garmin-Connect-Workout-and-Schedule-creator) | Create Garmin Connect workouts with a "turbo language" and schedule them. | 2023&#x2011;06&#x2011;22&nbsp; | ⭐33 |
 | [garminfit](https://github.com/jmackie/garminfit) | 🏃 Rust library for working with ANT/Garmin .FIT files | 2018&#x2011;11&#x2011;28&nbsp; | ⭐10 |
-
-
 
 [contribution guidelines]: ./CONTRIBUTING.md
 [Watch faces]: https://developer.garmin.com/connect-iq/connect-iq-basics/app-types/#watchfaces
@@ -975,4 +964,3 @@ Monkey C or Connect IQ app development.
 [Device Apps]: https://developer.garmin.com/connect-iq/connect-iq-basics/app-types/#deviceapps
 [Audio content providers]: https://developer.garmin.com/connect-iq/connect-iq-basics/app-types/#audiocontentproviders
 [Monkey Barrels]: https://developer.garmin.com/connect-iq/core-topics/shareable-libraries/
-
