@@ -695,6 +695,7 @@
 "https://garmin.watchfacebuilder.com" = { name = "Watch Face Builder", description = "Build (or download) watch faces in the browser", closed_source = true }
 "https://github.com/DavidBaddeley/connectiq-tester" = { description = "Fork of `connectiq-tester` with screenshot support"}
 "https://github.com/SilenceLeo/snowb-bmf" = {}
+"https://github.com/TheoInTech/monkey-c-garmin" = {}
 "https://github.com/blackdogit/connectiq-monkeyc" = {}
 "https://github.com/blackshadev/garmin-connectiq-release-action" = {}
 "https://github.com/bombsimon/garmin-monkeyc.nvim" = {}
