@@ -767,6 +767,7 @@
 "https://github.com/sunpazed/garmin-waketest" = { description = "Watchface to verify timings, and poll frequency of `onUpdate()`" }
 
 [garmin_data]
+"https://activitymerge.com/" = { name = "ActivityMerge", description = "Merge split FIT files from Garmin, Wahoo, COROS & co. into one activity, client-side in the browser.", closed_source = true }
 "https://github.com/DynamicsNinja/garminconnect-js" = {}
 "https://github.com/KristianP26/ble-scale-sync" = {}
 "https://github.com/Nick2bad4u/FitFileViewer" = {}
