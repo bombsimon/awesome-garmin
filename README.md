@@ -10,7 +10,7 @@ and tools that integrate with the Garmin ecosystem and services.
 > To help exploring relevant resources the items in each segmented are _sorted
 > by last activity_ if available.
 >
-> _This README was last generated at 2026-12-28_.
+> _This README was last generated at 2026-12-29_.
 
 Contributions are always welcome! See the [contribution guidelines] for what
 fits in the list and how to add it.
@@ -22,6 +22,21 @@ generation date) will be placed in a collapsible section to reduce clutter.
 Resources marked with 🔒 are closed source and repositories marked with 🗄️ are
 archived.
 
+> [!TIP]
+>
+> <picture>
+> <source media="(prefers-color-scheme: dark)"
+> srcset="https://raw.githubusercontent.com/bombsimon/rafiki/main/docs/src/assets/rafiki-icon-light.svg">
+> <img alt="rafiki logo" width="96" align="right"
+> src="https://raw.githubusercontent.com/bombsimon/rafiki/main/docs/src/assets/rafiki-icon-dark.svg">
+> </picture>
+>
+> **Writing Monkey C?** I maintain this list and I'm also building [rafiki], a
+> formatter, linter, language server and test coverage tool for Monkey C.
+>
+> I'd love for you to try it out! Bugs, ideas and all other feedback are very
+> welcome in an [issue][rafiki issue].
+
 ## Contents
 
 - [Watch faces](#watch-faces) (226)
@@ -31,9 +46,9 @@ archived.
 - [Audio Content Providers](#audio-content-providers) (1)
 - [Barrels](#barrels) (18)
 - [Companion apps](#companion-apps) (14)
-- [Tools](#tools) (47)
+- [Tools](#tools) (48)
 - [Miscellaneous](#miscellaneous) (24)
-- [Garmin Data](#garmin-data) (36)
+- [Garmin Data](#garmin-data) (37)
 
 ## Watch faces
 
@@ -43,19 +58,19 @@ allow them to have minimal impact on the device’s battery life.
 
 | Name | Last&nbsp;updated | Stars |
 | ---- | ----------------- | ----- |
+| [phosphore-connect-iq](https://github.com/Norulab/phosphore-connect-iq) | 2026&#x2011;12&#x2011;29&nbsp; | ⭐1 |
+| [SwissRailwayClock](https://github.com/ahuggel/SwissRailwayClock) | 2026&#x2011;12&#x2011;29&nbsp; | ⭐34 |
+| [garmin-seaside](https://github.com/bombsimon/garmin-seaside) | 2026&#x2011;12&#x2011;28&nbsp; | ⭐8 |
+| [garmin-multicolor](https://github.com/bombsimon/garmin-multicolor) | 2026&#x2011;12&#x2011;28&nbsp; | |
 | [garmin-watchface-protomolecule](https://github.com/blotspot/garmin-watchface-protomolecule) | 2026&#x2011;12&#x2011;26&nbsp; | ⭐91 |
 | [EasyDisplay](https://github.com/Holger-L/EasyDisplay) | 2026&#x2011;12&#x2011;23&nbsp; | |
 | [garmin-abouttime](https://github.com/samuelmr/garmin-abouttime) | 2026&#x2011;12&#x2011;22&nbsp; | ⭐38 |
-| [phosphore-connect-iq](https://github.com/Norulab/phosphore-connect-iq) | 2026&#x2011;12&#x2011;21&nbsp; | ⭐1 |
-| [garmin-seaside](https://github.com/bombsimon/garmin-seaside) | 2026&#x2011;12&#x2011;20&nbsp; | ⭐8 |
 | [zRenardWatch](https://github.com/zRenard/zRenardWatch) | 2026&#x2011;12&#x2011;16&nbsp; | |
-| [SwissRailwayClock](https://github.com/ahuggel/SwissRailwayClock) | 2026&#x2011;12&#x2011;14&nbsp; | ⭐34 |
 | [Yet-Another-WatchFace](https://github.com/Laverlin/Yet-Another-WatchFace) | 2026&#x2011;12&#x2011;13&nbsp; | ⭐69 |
-| [garmin-multicolor](https://github.com/bombsimon/garmin-multicolor) | 2026&#x2011;12&#x2011;03&nbsp; | |
 | [timeless](https://github.com/voseldop/timeless) | 2026&#x2011;12&#x2011;01&nbsp; | ⭐1 |
 | [garmin-nyan-cat](https://github.com/sunpazed/garmin-nyan-cat) | 2026&#x2011;11&#x2011;04&nbsp; | ⭐23 |
 | [Essence](https://github.com/dev-whiterice/Essence) | 2026&#x2011;10&#x2011;22&nbsp; | ⭐6 |
-| [MoveToBeActive](https://github.com/fevieira27/MoveToBeActive) | 2026&#x2011;10&#x2011;13&nbsp; | ⭐47 |
+| [MoveToBeActive](https://github.com/fevieira27/MoveToBeActive) | 2026&#x2011;10&#x2011;13&nbsp; | ⭐48 |
 | [garmin-watchfaces](https://github.com/Gumix/garmin-watchfaces) | 2026&#x2011;10&#x2011;09&nbsp; | ⭐3 |
 | [smartarcstrip](https://github.com/okdar/smartarcstrip) | 2026&#x2011;08&#x2011;31&nbsp; | ⭐4 |
 | [smartarcsactive](https://github.com/okdar/smartarcsactive) | 2026&#x2011;08&#x2011;27&nbsp; | ⭐11 |
@@ -290,7 +305,7 @@ the presentation.
 
 | Name | Description | Last&nbsp;updated | Stars |
 | ---- | ----------- | ----------------- | ----- |
-| [walker](https://github.com/wwarby/walker) | A free data field for Garmin watches to provide stats for walking activities | 2026&#x2011;12&#x2011;25&nbsp; | ⭐70 |
+| [walker](https://github.com/wwarby/walker) | A free data field for Garmin watches to provide stats for walking activities | 2026&#x2011;12&#x2011;29&nbsp; | ⭐70 |
 | [GarminHikeDifficulty](https://github.com/AlexBarinov/GarminHikeDifficulty) | Calculates your real time Shenandoah's Hiking Difficulty as defined on National Park Service site | 2026&#x2011;12&#x2011;16&nbsp; | ⭐5 |
 | [Connect-IQ-lap-max-speed](https://github.com/holubp/Connect-IQ-lap-max-speed) | Simple Garmin Connect IQ app to enable per-lap maximum speed for Garmin Fenix watches. | 2026&#x2011;12&#x2011;12&nbsp; | ⭐2 |
 | [open-location-code](https://github.com/google/open-location-code) | Open Location Code is a library to generate short codes, called "plus codes", that can be used as digital addresses where street addresses don't exist. | 2026&#x2011;12&#x2011;07&nbsp; | ⭐4382 |
@@ -433,12 +448,12 @@ are also launchable at any time.
 
 | Name | Description | Last&nbsp;updated | Stars |
 | ---- | ----------- | ----------------- | ----- |
+| [garmin-divesite-weather-widget](https://github.com/mikeller/garmin-divesite-weather-widget) | Show the Weather Conditions at Your Favourite Divesite as a Widget on Your Garmin Watch. | 2026&#x2011;12&#x2011;28&nbsp; | ⭐3 |
 | [SimpTemp](https://github.com/zivke/SimpTemp) | Simple temperature widget for Garmin watches | 2026&#x2011;12&#x2011;27&nbsp; | ⭐2 |
 | [WoP](https://github.com/Marios007/WoP) | Pregnancy Widget for Garmin Watches | 2026&#x2011;12&#x2011;25&nbsp; | |
 | [gopro-remote-connectiq](https://github.com/ad220/gopro-remote-connectiq) | Garmin ConnectIQ widget to control a GoPro from your wrist | 2026&#x2011;12&#x2011;23&nbsp; | ⭐13 |
 | [hasscontrol](https://github.com/hatl/hasscontrol) | Simple garmin widget to control home assistant scenes | 2026&#x2011;12&#x2011;22&nbsp; | ⭐277 |
 | [openhab-garmin](https://github.com/openhab/openhab-garmin) | A Garmin widget that connects your wearable or cycling computer to openHAB, an open-source home automation platform. | 2026&#x2011;12&#x2011;20&nbsp; | ⭐7 |
-| [garmin-divesite-weather-widget](https://github.com/mikeller/garmin-divesite-weather-widget) | Show the Weather Conditions at Your Favourite Divesite as a Widget on Your Garmin Watch. | 2026&#x2011;12&#x2011;15&nbsp; | ⭐3 |
 | [evccg](https://github.com/METIQ-Solutions/evccg) | A Garmin widget that displays data from evcc, an open-source software solution for solar-powered EV charging. | 2026&#x2011;12&#x2011;13&nbsp; | ⭐7 |
 | [Garmin-TaskerRemote](https://github.com/Karth01/Garmin-TaskerRemote) | A glance/app designed to add smartwatch functionality to a garmin watch via Buttons and Menu screen. | 2026&#x2011;12&#x2011;12&nbsp; | |
 | [Insta360-Remote-CIQ](https://github.com/arsfabula/Insta360-Remote-CIQ) | Garmin Connect IQ Remote for Insta360 Cameras | 2026&#x2011;12&#x2011;06&nbsp; | ⭐17 |
@@ -566,9 +581,9 @@ FIT files.
 
 | Name | Description | Last&nbsp;updated | Stars |
 | ---- | ----------- | ----------------- | ----- |
-| [GarminHomeAssistant](https://github.com/house-of-abbey/GarminHomeAssistant) | Garmin application to provide a dashboard to control your Home Assistant | 2026&#x2011;12&#x2011;27&nbsp; | ⭐397 |
+| [GarminHomeAssistant](https://github.com/house-of-abbey/GarminHomeAssistant) | Garmin application to provide a dashboard to control your Home Assistant | 2026&#x2011;12&#x2011;29&nbsp; | ⭐399 |
+| [garmin-otp-authenticator](https://github.com/ch1bo/garmin-otp-authenticator) | Garmin ConnectIQ Widget for One Time Passwords (HOTP / TOTP / Steam Guard) | 2026&#x2011;12&#x2011;28&nbsp; | ⭐121 |
 | [garmin-wristtalk](https://github.com/grzegorz-krzyzak/garmin-wristtalk) | WristTalk - voice assistant for Home Assistant on your Garmin watch (Connect IQ app) | 2026&#x2011;12&#x2011;27&nbsp; | ⭐1 |
-| [garmin-otp-authenticator](https://github.com/ch1bo/garmin-otp-authenticator) | Garmin ConnectIQ Widget for One Time Passwords (HOTP / TOTP / Steam Guard) | 2026&#x2011;12&#x2011;27&nbsp; | ⭐121 |
 | [Meditate](https://github.com/dliedke/Meditate) | [App no longer mainteined] - Totally free application developed by vtrifonov and compiled/enhanced for newer Garmin watch models by dliedke. Published in Garmin Connect IQ store at https://apps.garmin.com/en-US/apps/c5fc5ea5-7d12-4fb9-be9c-701663a39db7 | 2026&#x2011;12&#x2011;26&nbsp; | ⭐4 |
 | [Meditate](https://github.com/floriangeigl/Meditate) | Free Meditation & Breathwork app for Garmin watches. Published in Garmin Connect IQ store at https://apps.garmin.com/apps/e6f3f3d2-3ea6-4ec1-81a5-977c708eb75b - reincarnation of the app developed by vtrifonov and dliedke. | 2026&#x2011;12&#x2011;25&nbsp; | ⭐11 |
 | [garmin-qr](https://github.com/zetxek/garmin-qr) | Garmin IQ application to generate and display QR codes and barcodes | 2026&#x2011;12&#x2011;24&nbsp; | ⭐7 |
@@ -808,7 +823,7 @@ device directly.
 
 | Name | Description | Last&nbsp;updated | Stars |
 | ---- | ----------- | ----------------- | ----- |
-| [terento](https://github.com/VooZ2/terento) | Free OpenStreetMap maps for Garmin watches and Edge bike computers. Mac app and web installer. | 2026&#x2011;12&#x2011;27&nbsp; | ⭐38 |
+| [terento](https://github.com/VooZ2/terento) | Free OpenStreetMap maps for Garmin watches and Edge bike computers. Mac app and web installer. | 2026&#x2011;12&#x2011;29&nbsp; | ⭐38 |
 | [garmin](https://github.com/buessow/garmin) | Glucose displays for Garmin devices. | 2026&#x2011;12&#x2011;01&nbsp; | ⭐12 |
 | [gimporter](https://github.com/gimportexportdevs/gimporter) | Garmin Connect App to import GPX and FIT files | 2026&#x2011;11&#x2011;16&nbsp; | ⭐32 |
 | [gexporter](https://github.com/gimportexportdevs/gexporter) | Android App to export GPX and FIT to garmin devices | 2026&#x2011;11&#x2011;16&nbsp; | ⭐30 |
@@ -830,13 +845,15 @@ tools, testing and tools to create fonts and graphics.
 
 | Name | Description | Last&nbsp;updated | Stars |
 | ---- | ----------- | ----------------- | ----- |
+| [rafiki](https://github.com/bombsimon/rafiki) | 🐒 Monkey C linter, formatter and coverage together with your best toolbox to work with Monkey C code | 2026&#x2011;12&#x2011;29&nbsp; | ⭐7 |
+| [monkeyc-optimizer](https://github.com/markw65/monkeyc-optimizer) | Utilities for optimizing monkeyc projects | 2026&#x2011;12&#x2011;29&nbsp; | ⭐19 |
+| [connect-iq-mcp](https://github.com/idoo/connect-iq-mcp) | MCP server for Garmin Connect IQ developers. Read-only by default, asks before anything goes public. | 2026&#x2011;12&#x2011;29&nbsp; | |
+| [monkeyc-optimizer.nvim](https://github.com/bombsimon/monkeyc-optimizer.nvim) | Bridge between garmin-monkeyc.nvim and markw65/monkeyc-optimizer | 2026&#x2011;12&#x2011;28&nbsp; | ⭐1 |
+| [garmin-monkeyc.nvim](https://github.com/bombsimon/garmin-monkeyc.nvim) | Neovim port of the official Monkey C VS Code extension, with LSP support | 2026&#x2011;12&#x2011;28&nbsp; | ⭐4 |
+| [rafiki-vscode](https://github.com/bombsimon/rafiki-vscode) | VS Code plugin for `rafiki` | 2026&#x2011;12&#x2011;28&nbsp; | |
 | [prettier-extension-monkeyc](https://github.com/markw65/prettier-extension-monkeyc) | A VSCode extension for Garmin MonkeyC | 2026&#x2011;12&#x2011;27&nbsp; | ⭐19 |
-| [monkeyc-optimizer](https://github.com/markw65/monkeyc-optimizer) | Utilities for optimizing monkeyc projects | 2026&#x2011;12&#x2011;27&nbsp; | ⭐19 |
 | [garmin-connectiq-release-action](https://github.com/blackshadev/garmin-connectiq-release-action) | Github action to release / export a garmin ConnectIQ app | 2026&#x2011;12&#x2011;24&nbsp; | ⭐3 |
-| [monkey-c-rs](https://github.com/bombsimon/monkey-c-rs) | 🐒 `rafiki` - Monkey C linter, formatter and coverage together with your best toolbox to work with Monkey C code | 2026&#x2011;12&#x2011;22&nbsp; | ⭐7 |
-| [connect-iq-mcp](https://github.com/idoo/connect-iq-mcp) | MCP server for Garmin Connect IQ developers. Read-only by default, asks before anything goes public. | 2026&#x2011;12&#x2011;22&nbsp; | |
 | [prettier-plugin-monkeyc](https://github.com/markw65/prettier-plugin-monkeyc) | A prettier plugin for Garmin monkey-c | 2026&#x2011;12&#x2011;21&nbsp; | ⭐18 |
-| [garmin-monkeyc.nvim](https://github.com/bombsimon/garmin-monkeyc.nvim) | Neovim port of the official Monkey C VS Code extension, with LSP support | 2026&#x2011;12&#x2011;17&nbsp; | ⭐4 |
 | [idea-monkeyc](https://github.com/dtretyakov/idea-monkeyc) | Garmin Connect IQ development in IntelliJ IDEA: Monkey C, building, the simulator and the debugger | 2026&#x2011;12&#x2011;14&nbsp; | ⭐2 |
 | [connectiq-sdk-manager](https://github.com/pcolby/connectiq-sdk-manager) | Garmin's Connect IQ SDK Manager as an AppImage | 2026&#x2011;12&#x2011;14&nbsp;🗄️ | ⭐49 |
 | [snowb-bmf](https://github.com/SilenceLeo/snowb-bmf) | Bitmap Font Generator Online | 2026&#x2011;12&#x2011;03&nbsp; | ⭐587 |
@@ -847,7 +864,6 @@ tools, testing and tools to create fonts and graphics.
 | [connectiq-tester](https://github.com/DavidBaddeley/connectiq-tester) | Fork of `connectiq-tester` with screenshot support | 2026&#x2011;10&#x2011;08&nbsp; | ⭐6 |
 | [action-connectiq-tester](https://github.com/matco/action-connectiq-tester) | GitHub action for `connectiq-tester` | 2026&#x2011;09&#x2011;01&nbsp; | ⭐7 |
 | [tree-sitter-monkey-c](https://github.com/bombsimon/tree-sitter-monkey-c) | Tree-sitter implementation for Monkey C | 2026&#x2011;07&#x2011;19&nbsp; | |
-| [monkeyc-optimizer.nvim](https://github.com/bombsimon/monkeyc-optimizer.nvim) | Bridge between garmin-monkeyc.nvim and markw65/monkeyc-optimizer | 2026&#x2011;07&#x2011;19&nbsp; | ⭐1 |
 | [docker-connectiq](https://github.com/kalemena/docker-connectiq) | Garmin Tools - Connect IQ SDK and Eclipse IDE plugins as a Docker container | 2026&#x2011;07&#x2011;16&nbsp; | ⭐36 |
 | [fontbm](https://github.com/vladimirgamalyan/fontbm) | BMFont compatible, cross-platform (Linux/macOS/Windows) command line bitmap font generator (FreeType2 based). | 2026&#x2011;07&#x2011;15&nbsp; | ⭐311 |
 | [msdf-bmfont-xml](https://github.com/soimy/msdf-bmfont-xml) | Generate BMFont texture and spec XML using msdfgen | 2026&#x2011;05&#x2011;15&nbsp; | ⭐364 |
@@ -885,12 +901,12 @@ repositories with several types of apps.
 
 | Name | Description | Last&nbsp;updated | Stars |
 | ---- | ----------- | ----------------- | ----- |
+| [connect-iq](https://github.com/AndrewKhassapov/connect-iq) | Creating a Garmin watch-face 101 | 2026&#x2011;12&#x2011;28&nbsp; | ⭐82 |
 | [garmin-device-specs](https://github.com/blotspot/garmin-device-specs) | A List of all Garmin device specs parsed from their developer site | 2026&#x2011;11&#x2011;22&nbsp; | ⭐3 |
 | [garmin](https://github.com/acrossthekyle/garmin) | Collection of projects created over the years for Garmin watches. | 2025&#x2011;08&#x2011;19&nbsp; | ⭐8 |
 | [workspace-ConnectIQ](https://github.com/rbsexton/workspace-ConnectIQ) | Garmin Connect IQ Apps | 2025&#x2011;02&#x2011;11&nbsp; | ⭐6 |
 | [connectiq-apps](https://github.com/garmin/connectiq-apps) | A collection of Connect IQ apps. | 2025&#x2011;01&#x2011;08&nbsp; | ⭐599 |
 | [MonkeyAOC](https://github.com/YAWNICK/MonkeyAOC) | [Advent of Code](https://adventofcode.com) in Monkey C | 2024&#x2011;12&#x2011;03&nbsp; | ⭐4 |
-| [connect-iq](https://github.com/AndrewKhassapov/connect-iq) | Creating a Garmin watch-face 101 | 2024&#x2011;11&#x2011;14&nbsp; | ⭐82 |
 | [NextMatchReminder](https://github.com/ZachXu/NextMatchReminder) | Garmin Application including WatchFace project ,Widget project and a share lib which synchronizing data | 2024&#x2011;10&#x2011;14&nbsp; | ⭐1 |
 | [garmin-complicate-circle](https://github.com/sunpazed/garmin-complicate-circle) | An example application that demonstrates system6 complications | 2024&#x2011;08&#x2011;30&nbsp; | ⭐5 |
 | [garmin-complicate](https://github.com/sunpazed/garmin-complicate) | An example application that demonstrates system6 complications | 2024&#x2011;07&#x2011;12&nbsp; | ⭐9 |
@@ -919,22 +935,22 @@ Monkey C or Connect IQ app development.
 
 | Name | Description | Last&nbsp;updated | Stars |
 | ---- | ----------- | ----------------- | ----- |
-| [home-assistant-garmin_connect](https://github.com/cyberjunky/home-assistant-garmin_connect) | This Garmin Connect integration allows you to expose and upload data from and to Garmin Connect to Home Assistant. | 2026&#x2011;12&#x2011;28&nbsp; | ⭐601 |
-| [ai-garmin-trainer](https://github.com/eye1/ai-garmin-trainer) | A private AI coach for your Garmin data. Runs on your Mac or Windows PC with the model you choose. | 2026&#x2011;12&#x2011;27&nbsp; | ⭐4 |
-| [GarminDB](https://github.com/tcgoetz/GarminDB) | Download and parse data from Garmin Connect or a Garmin watch, FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless databases with Jupyter notebooks. | 2026&#x2011;12&#x2011;27&nbsp; | ⭐3381 |
-| [inreach-telegram](https://github.com/morgunovtech/inreach-telegram) | Your family sees your Garmin inReach messages and position in a private Telegram group, without installing Garmin Messenger. A small Cloudflare Worker you set up yourself: live location, cost estimate, silence alarm. Not an SOS replacement. | 2026&#x2011;12&#x2011;27&nbsp; | |
-| [Garmin_Local_Archive](https://github.com/Wewoc/Garmin_Local_Archive) | Local database for offline analysis of Garmin health data. Combines Garmin Connect API and GDPR export data with weather, pollen and air quality context from Open-Meteo and Bright Sky. Includes dashboards, Excel reports and a local MCP server for AI-assisted analysis. Export as JSON, CSV and InfluxDB Line Protocol. Windows app, no setup required. | 2026&#x2011;12&#x2011;27&nbsp; | ⭐31 |
-| [openathlete](https://github.com/openathleteorg/openathlete) | The open-source alternative to TrainingPeaks. Self-hostable endurance training platform. Your data stays yours. | 2026&#x2011;12&#x2011;24&nbsp; | ⭐206 |
-| [python-garminconnect](https://github.com/cyberjunky/python-garminconnect) | Python 3 API wrapper for Garmin Connect to get statistics and set activities | 2026&#x2011;12&#x2011;24&nbsp; | ⭐3362 |
+| [home-assistant-garmin_connect](https://github.com/cyberjunky/home-assistant-garmin_connect) | This Garmin Connect integration allows you to expose and upload data from and to Garmin Connect to Home Assistant. | 2026&#x2011;12&#x2011;29&nbsp; | ⭐603 |
+| [GarminDB](https://github.com/tcgoetz/GarminDB) | Download and parse data from Garmin Connect or a Garmin watch, FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless databases with Jupyter notebooks. | 2026&#x2011;12&#x2011;29&nbsp; | ⭐3382 |
+| [openathlete](https://github.com/openathleteorg/openathlete) | The open-source alternative to TrainingPeaks. Self-hostable endurance training platform. Your data stays yours. | 2026&#x2011;12&#x2011;29&nbsp; | ⭐211 |
+| [Garmin_Local_Archive](https://github.com/Wewoc/Garmin_Local_Archive) | Local database for offline analysis of Garmin health data. Combines Garmin Connect API and GDPR export data with weather, pollen and air quality context from Open-Meteo and Bright Sky. Includes dashboards, Excel reports and a local MCP server for AI-assisted analysis. Export as JSON, CSV and InfluxDB Line Protocol. Windows app, no setup required. | 2026&#x2011;12&#x2011;29&nbsp; | ⭐31 |
+| [ai-garmin-trainer](https://github.com/eye1/ai-garmin-trainer) | A private AI coach for your Garmin data. Runs on your Mac or Windows PC with the model you choose. | 2026&#x2011;12&#x2011;28&nbsp; | ⭐4 |
+| [inreach-telegram](https://github.com/morgunovtech/inreach-telegram) | Your family sees your Garmin inReach messages and position in a private Telegram group, without installing Garmin Messenger. A small Cloudflare Worker you set up yourself: live location, cost estimate, silence alarm. Not an SOS replacement. | 2026&#x2011;12&#x2011;28&nbsp; | |
+| [python-garminconnect](https://github.com/cyberjunky/python-garminconnect) | Python 3 API wrapper for Garmin Connect to get statistics and set activities | 2026&#x2011;12&#x2011;24&nbsp; | ⭐3366 |
 | [garmin-health-data](https://github.com/diegoscarabelli/garmin-health-data) | A simple Python CLI to download Garmin Connect data as local files and load them into a SQLite database for analysis | 2026&#x2011;12&#x2011;23&nbsp; | ⭐137 |
 | [ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) | Universal BLE Smart Scale bridge. Captures body composition from Renpho, Xiaomi & 20+ others, syncs to Garmin Connect, Strava, MQTT (Home Assistant), InfluxDB, Webhooks, Ntfy & local files (CSV/JSONL). Headless CLI for Raspberry Pi, Linux, macOS & Windows. | 2026&#x2011;12&#x2011;23&nbsp; | ⭐256 |
 | [FitFileViewer](https://github.com/Nick2bad4u/FitFileViewer) | Fit File Viewer - Cross-Platform application to analyze Fit files. Builds available for Windows, Mac, and Linux in a variety of formats. | 2026&#x2011;12&#x2011;23&nbsp; | ⭐74 |
 | [export2garmin](https://github.com/RobertWojtowicz/export2garmin) | Export Mi - Xiaomi scale & Omron data to Garmin Connect | 2026&#x2011;12&#x2011;12&nbsp; | ⭐276 |
 | [rustyfit](https://github.com/muktihari/rustyfit) | The #![no_std] Rust library for decoding and encoding Garmin FIT files supporting FIT Protocol V2. | 2026&#x2011;12&#x2011;11&nbsp; | ⭐18 |
 | [fit](https://github.com/muktihari/fit) | A FIT SDK for decoding and encoding Garmin FIT files in Go supporting FIT Protocol V2. | 2026&#x2011;12&#x2011;08&nbsp; | ⭐189 |
-| [garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) | A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long term health trends with Grafana | 2026&#x2011;12&#x2011;07&nbsp; | ⭐3592 |
+| [garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) | A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long term health trends with Grafana | 2026&#x2011;12&#x2011;07&nbsp; | ⭐3593 |
 | [fit-rust](https://github.com/zzyandzzy/fit-rust) | fit-rust is a Rust library designed for reading, writing, and merging FIT protocol files. | 2026&#x2011;12&#x2011;04&nbsp; | ⭐13 |
-| [connect-personal-api-python](https://github.com/garmin/connect-personal-api-python) | Python client and command-line interface for Garmin Connect Personal API. | 2026&#x2011;11&#x2011;30&nbsp; | ⭐164 |
+| [connect-personal-api-python](https://github.com/garmin/connect-personal-api-python) | Python client and command-line interface for Garmin Connect Personal API. | 2026&#x2011;11&#x2011;30&nbsp; | ⭐165 |
 | [garminconnect-js](https://github.com/DynamicsNinja/garminconnect-js) | Unofficial TypeScript client for Garmin Connect, for Node and Next.js | 2026&#x2011;11&#x2011;24&nbsp; | ⭐9 |
 | [garmin-workouts](https://github.com/mkuthan/garmin-workouts) | Command line tool for managing Garmin workouts. | 2026&#x2011;11&#x2011;10&nbsp; | ⭐129 |
 | [openivity.github.io](https://github.com/openivity/openivity.github.io) | An open-source fitness analytic platform offering data visualization (with OpenStreetMap), edit, convert, and combine multiple FIT, GPX, and TCX activity files. 100% client-side power! (WebAssembly) | 2026&#x2011;11&#x2011;08&nbsp; | ⭐44 |
@@ -947,7 +963,7 @@ Monkey C or Connect IQ app development.
 | [Inreach-Mapshare](https://github.com/OpenGIS/Inreach-Mapshare) | Display Your Live inReach MapShare Data on Your WordPress Site | 2026&#x2011;09&#x2011;05&nbsp; | ⭐12 |
 | [RouteTimer](https://github.com/jamiemitchellconsultants/RouteTimer) | Predicts cycling route times from your own power history and a physics simulation over the elevation profile — self-hosted, .NET/Blazor/PostgreSQL. | 2026&#x2011;08&#x2011;31&nbsp; | |
 | [MapToGarmin](https://github.com/jamiemitchellconsultants/MapToGarmin) | Convert a Google Maps route to a Garmin GPX course, entirely client-side | 2026&#x2011;08&#x2011;24&nbsp; | |
-| [garmin-connect-mcp](https://github.com/etweisberg/garmin-connect-mcp) | Garmin Connect MCP | 2026&#x2011;07&#x2011;12&nbsp; | ⭐46 |
+| [garmin-connect-mcp](https://github.com/etweisberg/garmin-connect-mcp) | Garmin Connect MCP | 2026&#x2011;07&#x2011;12&nbsp; | ⭐45 |
 | [garth](https://github.com/matin/garth) | [DEPRECATED] Garmin SSO auth + Connect Python client | 2026&#x2011;06&#x2011;09&nbsp; | ⭐823 |
 | [garminexport](https://github.com/petergardfjall/garminexport) | [DEPRECATED] Garmin Connect activity exporter and backup tool | 2026&#x2011;05&#x2011;19&nbsp; | ⭐561 |
 | [share-your-garmin-workout](https://github.com/fulippo/share-your-garmin-workout) | Chrome extension to share your Garmin Connect workout with your friends | 2026&#x2011;05&#x2011;04&nbsp; | ⭐27 |
@@ -955,6 +971,7 @@ Monkey C or Connect IQ app development.
 | [garmin-fetch](https://github.com/nicohlr/garmin-fetch) | GUI desktop application built to streamline the process of fetching activity data from Garmin Connect. | 2023&#x2011;09&#x2011;08&nbsp; | ⭐1 |
 | [Garmin-Connect-Workout-and-Schedule-creator](https://github.com/sydspost/Garmin-Connect-Workout-and-Schedule-creator) | Create Garmin Connect workouts with a "turbo language" and schedule them. | 2023&#x2011;06&#x2011;22&nbsp; | ⭐34 |
 | [garminfit](https://github.com/jmackie/garminfit) | 🏃 Rust library for working with ANT/Garmin .FIT files | 2018&#x2011;11&#x2011;28&nbsp; | ⭐10 |
+| [ActivityMerge](https://activitymerge.com/)&nbsp;🔒 | Merge split FIT files from Garmin, Wahoo, COROS & co. into one activity, client-side in the browser. | | |
 
 [contribution guidelines]: ./CONTRIBUTING.md
 [Watch faces]: https://developer.garmin.com/connect-iq/connect-iq-basics/app-types/#watchfaces
@@ -964,3 +981,5 @@ Monkey C or Connect IQ app development.
 [Device Apps]: https://developer.garmin.com/connect-iq/connect-iq-basics/app-types/#deviceapps
 [Audio content providers]: https://developer.garmin.com/connect-iq/connect-iq-basics/app-types/#audiocontentproviders
 [Monkey Barrels]: https://developer.garmin.com/connect-iq/core-topics/shareable-libraries/
+[rafiki]: https://github.com/bombsimon/rafiki
+[rafiki issue]: https://github.com/bombsimon/rafiki/issues/new
