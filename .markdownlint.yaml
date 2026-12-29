@@ -5,9 +5,9 @@ MD013:
 # The same heading is used for older resources in several sections.
 MD024:
   siblings_only: true
-# Needed to collapse older resources.
+# Needed to collapse older resources and to align images with text.
 MD033:
-  allowed_elements: [details, summary]
+  allowed_elements: [details, img, picture, source, summary]
 # Descriptions come from the repositories and GitHub links bare URLs anyway.
 MD034: false
 # The pull request template has no title.
