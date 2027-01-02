@@ -805,3 +805,4 @@
 "https://github.com/tcgoetz/GarminDB" = {}
 "https://github.com/zhuyep/yuliang" = {}
 "https://github.com/zzyandzzy/fit-rust" = {}
+"https://runwrapped.com" = { name = "RunWrapped", description = "Local browser analysis of Garmin FIT, GPX, TCX and export ZIP files, with splits, heart-rate drift and yearly recaps.", closed_source = true }
